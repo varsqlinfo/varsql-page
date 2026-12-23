@@ -1,0 +1,38 @@
+{
+  "link.title.Docs": {
+    "message": "दस्तावेज़"
+  },
+  "link.title.Community": {
+    "message": "समुदाय"
+  },
+  "link.title.More": {
+    "message": "और"
+  },
+  "link.item.label.Introduction": {
+    "message": "परिचय"
+  },
+  "link.item.label.Installation": {
+    "message": "इंस्टॉल"
+  },
+  "link.item.label.Features": {
+    "message": "सुविधाएँ"
+  },
+  "link.item.label.License": {
+    "message": "लाइसेंस"
+  },
+  "link.item.label.Issues": {
+    "message": "इश्यू"
+  },
+  "link.item.label.Stack Overflow": {
+    "message": "Stack Overflow"
+  },
+  "link.item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "link.item.label.Releases": {
+    "message": "रिलीज़"
+  },
+  "link.item.label.Docker Hub": {
+    "message": "Docker Hub"
+  }
+}

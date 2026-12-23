@@ -1,33 +1,240 @@
 {
-  "user": {
+  "home.meta.title": {
+    "message": "오픈소스 웹 SQL 도구"
+  },
+  "home.meta.description": {
+    "message": "VarSQL 은 오픈소스 웹 SQL 도구입니다. SQL 편집기, AI SQL 도우미, ERD, 실행계획, 내보내기, DB 비교, 접근 관리를 브라우저에서 사용합니다."
+  },
+  "home.hero.badge": {
+    "message": "새 화면, AI SQL 도우미, ERD, 실행계획"
+  },
+  "home.hero.title": {
+    "message": "설치 없이 브라우저로 쓰는 팀용 SQL 도구"
+  },
+  "home.hero.lead": {
+    "message": "VarSQL 은 개발자와 DBA 가 DB 클라이언트를 설치하지 않고 브라우저에서 DB 작업을 하게 해 줍니다. 접속 정보를 한곳에서 관리하므로 DB 접근을 통제할 수 있습니다."
+  },
+  "home.hero.start": {
+    "message": "시작하기"
+  },
+  "home.hero.download": {
+    "message": "다운로드"
+  },
+  "home.hero.meta": {
+    "message": "오픈소스 · Apache License 2.0 · Java 21, Tomcat 또는 Docker 로 실행"
+  },
+  "home.hero.shotAlt": {
+    "message": "VarSQL SQL 작업 화면: 객체 목록, SQL 편집기, 결과 그리드"
+  },
+  "home.db.label": {
+    "message": "지원 데이터베이스"
+  },
+  "home.features.title": {
+    "message": "DB 작업을 브라우저 하나로"
+  },
+  "home.features.lead": {
+    "message": "간단한 조회부터 스키마 문서와 예약 백업까지 한 화면에서 합니다."
+  },
+  "home.features.new": {
+    "message": "신규"
+  },
+  "home.feature.editor.title": {
+    "message": "SQL 편집기"
+  },
+  "home.feature.editor.body": {
+    "message": "Monaco 기반 편집기. DB 종류에 맞는 자동완성, 포맷, 여러 파일 탭, #{이름} / ${이름} 파라미터, 탭별 결과를 지원합니다."
+  },
+  "home.feature.ai.title": {
+    "message": "AI SQL 도우미"
+  },
+  "home.feature.ai.body": {
+    "message": "원하는 내용을 말로 적어 SQL 을 만들고, 고치고, 오류를 수정합니다. 답은 자동으로 적용되지 않으며 확인한 뒤 직접 적용합니다."
+  },
+  "home.feature.erd.title": {
+    "message": "ERD"
+  },
+  "home.feature.erd.body": {
+    "message": "스키마의 테이블과 관계를 그리고, 수정해서 저장하고, 저장한 버전을 비교하고, PNG / SVG 로 내려받습니다."
+  },
+  "home.feature.plan.title": {
+    "message": "실행계획"
+  },
+  "home.feature.plan.body": {
+    "message": "실행계획을 트리, 표, 원문으로 봅니다. 테이블 전체 읽기와 비용이 가장 큰 단계를 표시합니다."
+  },
+  "home.feature.export.title": {
+    "message": "내보내기와 문서"
+  },
+  "home.feature.export.body": {
+    "message": "테이블 명세서(Excel), DDL, 테이블 데이터를 내보냅니다. 조회 결과는 Excel, CSV, JSON, XML 로 내려받습니다."
+  },
+  "home.feature.compare.title": {
+    "message": "DB 비교"
+  },
+  "home.feature.compare.body": {
+    "message": "두 DB 또는 스키마의 테이블과 객체를 비교하고 결과를 HTML, Excel, PDF 로 내려받습니다."
+  },
+  "home.feature.template.title": {
+    "message": "코드 템플릿"
+  },
+  "home.feature.template.body": {
+    "message": "직접 만든 템플릿으로 테이블에서 SQL, MyBatis 문장, Java bean 을 만듭니다. 객체 메뉴에서 바로 실행합니다."
+  },
+  "home.feature.multidb.title": {
+    "message": "여러 DB 에 SQL 실행"
+  },
+  "home.feature.multidb.body": {
+    "message": "같은 SQL 을 여러 DB 에 한 번에 실행하고 DB 별 결과를 나란히 봅니다."
+  },
+  "home.feature.schedule.title": {
+    "message": "백업과 예약 작업"
+  },
+  "home.feature.schedule.body": {
+    "message": "데이터 / DDL 백업, SQL 작업, 데이터 이관을 cron 식으로 예약하고 실행 이력을 확인합니다."
+  },
+  "home.feature.access.title": {
+    "message": "접근 관리와 이력"
+  },
+  "home.feature.access.body": {
+    "message": "DB 계정은 서버에만 둡니다. 사용자 또는 그룹 단위로 DB 를 열어 주고 SQL 로그와 통계를 확인합니다."
+  },
+  "home.show.erd.title": {
+    "message": "스키마를 한눈에"
+  },
+  "home.show.erd.body": {
+    "message": "접근할 수 있는 스키마의 ERD 를 엽니다. 관계는 외래 키로 그리고, 외래 키가 없는 DB 는 컬럼 이름으로 추정할 수 있습니다."
+  },
+  "home.show.erd.p1": {
+    "message": "테이블, 컬럼, 관계를 수정하고 저장"
+  },
+  "home.show.erd.p2": {
+    "message": "저장할 때마다 버전이 남아 비교 가능"
+  },
+  "home.show.erd.p3": {
+    "message": "PNG / SVG 로 내려받기"
+  },
+  "home.show.erd.alt": {
+    "message": "예제 DB 의 ERD"
+  },
+  "home.show.plan.title": {
+    "message": "느린 쿼리를 미리 찾기"
+  },
+  "home.show.plan.body": {
+    "message": "선택한 문장의 실행계획을 봅니다. 실행계획은 요청할 때만 구하고, 구한 뒤에는 rollback 합니다."
+  },
+  "home.show.plan.p1": {
+    "message": "예상 실행계획과 실제 실행계획"
+  },
+  "home.show.plan.p2": {
+    "message": "테이블 전체 읽기 경고"
+  },
+  "home.show.plan.p3": {
+    "message": "트리 / 표 / 원문 보기"
+  },
+  "home.show.plan.alt": {
+    "message": "테이블 전체 읽기를 표시한 실행계획 탭"
+  },
+  "home.show.stats.title": {
+    "message": "누가 무엇을 실행했는지 확인"
+  },
+  "home.show.stats.body": {
+    "message": "매니저는 날짜별, 명령 유형별, 사용자별 SQL 실행 수를 보고, 문장별 로그를 열거나 실행 중인 SQL 을 취소할 수 있습니다."
+  },
+  "home.show.stats.p1": {
+    "message": "DB 별 SQL 통계와 로그"
+  },
+  "home.show.stats.p2": {
+    "message": "사용자 승인 / 차단, DB 차단"
+  },
+  "home.show.stats.p3": {
+    "message": "팀을 위한 용어집, 게시판, Q&A"
+  },
+  "home.show.stats.alt": {
+    "message": "SQL 통계 차트"
+  },
+  "home.roles.title": {
+    "message": "하나의 도구, 세 가지 역할"
+  },
+  "home.roles.lead": {
+    "message": "역할에 따라 허용된 화면과 DB 만 보입니다."
+  },
+  "home.role.user.name": {
     "message": "사용자"
   },
-  "user.features.summary": {
-    "message": "DB CLIENT 설치없이 쉽게 DB에 SQL 을 실행 할 수 있음. 테이블 데이터(CSV, XML, JSON, INSERT SQL) 내보내기 가능. 테이블 정의서 내보내기 기능"
+  "home.role.user.summary": {
+    "message": "권한을 받은 DB 에서 작업합니다."
   },
-  "manager": {
+  "home.role.user.i1": {
+    "message": "SQL 실행, 포맷, 저장"
+  },
+  "home.role.user.i2": {
+    "message": "AI SQL 도우미, ERD, 실행계획"
+  },
+  "home.role.user.i3": {
+    "message": "명세서, DDL, 데이터 내보내기"
+  },
+  "home.role.user.i4": {
+    "message": "용어집, SQL 이력, 게시판, 쪽지"
+  },
+  "home.role.manager.name": {
     "message": "매니저"
   },
-  "manager.features.summary": {
-    "message": "쉽게 사용자에게 권한을 부여할 수 있음. 사용자 사용 로그 확인 가능. 용어집 관리"
+  "home.role.manager.summary": {
+    "message": "사용자와 맡은 DB 를 관리합니다."
   },
-  "administrator": {
+  "home.role.manager.i1": {
+    "message": "사용자 승인, DB 그룹 관리"
+  },
+  "home.role.manager.i2": {
+    "message": "SQL 통계, 로그, 실행 중인 SQL"
+  },
+  "home.role.manager.i3": {
+    "message": "DB 비교, 용어집, 게시판, Q&A"
+  },
+  "home.role.manager.i4": {
+    "message": "백업, SQL 작업, 데이터 이관"
+  },
+  "home.role.admin.name": {
     "message": "관리자"
   },
-  "administrator.features.summary": {
-    "message": "DB 커넥션 정보와 커넥션 풀을 관리 할 수 있음"
+  "home.role.admin.summary": {
+    "message": "접속 정보와 시스템을 관리합니다."
   },
-  "main.page.varsql.descriptions": {
-    "message": "Varsql은 DB client 프로그램 설치없이 <br> <span>웹으로</span> DB를 접속 하여<br> SQL을 실행 할 수 있는 어플리케이션 입니다."
+  "home.role.admin.i1": {
+    "message": "DB 접속 정보와 커넥션 풀"
   },
-  "main.page.introduction": {
-    "message": "소개 영상보기"
+  "home.role.admin.i2": {
+    "message": "JDBC 드라이버"
   },
-  "main.page.latestVersion": {
-    "message": "최신버전"
+  "home.role.admin.i3": {
+    "message": "매니저와 담당 DB"
   },
-  "main.page.installation": {
-    "message": "설치방법"
+  "home.role.admin.i4": {
+    "message": "AI Provider / 모델, 오류 로그"
+  },
+  "home.start.title": {
+    "message": "몇 분이면 시작합니다"
+  },
+  "home.start.body": {
+    "message": "서버를 띄우고 브라우저로 접속해 설치 화면을 따라갑니다. 관리자 계정, 사이트 설정, 예제 DB(선택) 순서입니다."
+  },
+  "home.start.guide": {
+    "message": "설치 안내 보기"
+  },
+  "home.start.tab.tomcat": {
+    "message": "Tomcat 포함 배포판"
+  },
+  "home.closing.title": {
+    "message": "예제 DB 로 VarSQL 을 써 보세요"
+  },
+  "home.closing.lead": {
+    "message": "무료 오픈소스입니다. 이슈와 풀 리퀘스트를 환영합니다."
+  },
+  "home.closing.download": {
+    "message": "최신 버전 내려받기"
+  },
+  "home.closing.docs": {
+    "message": "문서 보기"
   },
   "theme.ErrorPageContent.title": {
     "message": "페이지에 오류가 발생하였습니다.",

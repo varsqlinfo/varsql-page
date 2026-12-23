@@ -1,25 +1,12 @@
 ---
-sidebar_position: 3
+sidebar_position: 9
+description: "Search columns across all tables of a schema with wildcards in VarSQL."
 ---
 
-# View All Table Columns
+# Table column search
 
-## View All Table Columns
+Finds columns across all tables of a schema. Use it to see which tables contain a column and whether its type is consistent.
 
-![08dd20768c6d4d24c1c111c5616471fb.png](./img/08dd20768c6d4d24c1c111c5616471fb.png)
-
-Go to Tools -> Utilities -> Click on Table Column Search
-
-## Input Information
-
-![05c953c72f86e08e2a4c01a4f26df783.png](./img/05c953c72f86e08e2a4c01a4f26df783.png)
-
-- Schema: Select the schema to search
-- Search: Enter the column to search and click Search
-
-## Download the Retrieved Columns
-
-![67d3c871e1e1473840606256ef510bc6.png](./img/67d3c871e1e1473840606256ef510bc6.png)
-
-Excel download result
-![a23c6712b50b301d475a359cb7c07053.png](./img/a23c6712b50b301d475a359cb7c07053.png)
+1. Open **Tools → Utilities → Table Column Search**.
+2. Choose a schema, enter the column to look for and search. The wildcards `*` (any characters) and `?` (one character) are supported.
+3. Search again within the result grid or download it.

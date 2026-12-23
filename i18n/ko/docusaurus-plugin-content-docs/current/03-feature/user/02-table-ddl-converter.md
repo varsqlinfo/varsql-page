@@ -1,27 +1,20 @@
 ---
-sidebar_position: 2
+sidebar_position: 8
+description: "VarSQL 로 테이블 DDL 을 다른 DB 종류(예: Oracle → PostgreSQL, MySQL)용으로 변환하는 방법."
 ---
 
 # 테이블 DDL 변환
 
-## 테이블 DDL 변환
+테이블 정보를 다른 DB 종류의 DDL 로 바꿉니다. DB 를 옮기거나 같은 구조를 다른 DB 에 만들 때 씁니다.
 
-![de7ea187646a80d0de23ff867b5a8e35.png](./img/de7ea187646a80d0de23ff867b5a8e35.png)
+1. **도구 → 유틸리티 → 테이블 DDL 변환** 을 엽니다.
+2. 정보를 입력합니다.
+   - 스키마: 변환할 스키마
+   - Database: 바꿀 DB 종류
+   - 테이블: 변환할 테이블
+3. **변환** 을 누르면 대상 DB 용 DDL 이 나옵니다.
+4. 결과를 확인하고 내려받습니다.
 
-도구-> 유틸리티 -> 테이블 DDL 변환 클릭
-
-## 정보입력
-
-![fae69d7907b82abcdf46bfc2ddc4025f.png](./img/fae69d7907b82abcdf46bfc2ddc4025f.png)
-
-- 스키마 : 변환할 스키마 선택
-- Database : 변경할 DB 선택
-- 테이블 : 변경할 테이블 선택
-
-변환
-
-## 테이블 DDL 변환
-
-![40d886f420b6796fb6aab1b5cbcb3446.png](./img/40d886f420b6796fb6aab1b5cbcb3446.png)
-
-다운로드
+:::tip
+데이터 타입은 DB 마다 달라 그대로 옮겨지지 않는 경우가 있습니다. 변환한 DDL 은 실행하기 전에 확인하세요.
+:::

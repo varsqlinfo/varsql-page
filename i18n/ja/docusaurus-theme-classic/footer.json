@@ -1,0 +1,38 @@
+{
+  "link.title.Docs": {
+    "message": "ドキュメント"
+  },
+  "link.title.Community": {
+    "message": "コミュニティ"
+  },
+  "link.title.More": {
+    "message": "その他"
+  },
+  "link.item.label.Introduction": {
+    "message": "はじめに"
+  },
+  "link.item.label.Installation": {
+    "message": "インストール"
+  },
+  "link.item.label.Features": {
+    "message": "機能"
+  },
+  "link.item.label.License": {
+    "message": "ライセンス"
+  },
+  "link.item.label.Issues": {
+    "message": "Issues"
+  },
+  "link.item.label.Stack Overflow": {
+    "message": "Stack Overflow"
+  },
+  "link.item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "link.item.label.Releases": {
+    "message": "リリース"
+  },
+  "link.item.label.Docker Hub": {
+    "message": "Docker Hub"
+  }
+}

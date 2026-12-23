@@ -1,43 +1,41 @@
 ---
 sidebar_position: 1
+description: "All VarSQL features by role: user, manager and administrator."
 ---
 
-# Feature Summary
+# Feature summary
+
+VarSQL offers three screens depending on your role. Click your name at the top right to see the screens you can open.
 
 ## User
 
-- Execute SQL queries and format queries
-- MyBatis parameter support with examples such as #\{a\}, $\{b\}
-- Automatic SQL generation (select, insert, delete, update)
-- [Register and use table-related queries or Java bean templates](./user/05-table-template-create.md)
-- Messaging feature between users
-- View and download SQL query results in detail
-- Component addition (Glossary, History)
-- [Export table specification](./user/01-table-spec-export.md)
-- [Export DDL](./user/04-table-ddl-export.md)
-- Generate DDL
-- Execute SQL on multiple databases
-- [View all table columns](./user/03-table-all-column-search.md)
-- Data import
-- Bulletin board feature
-- [Export table information as DDL for another DB](./user/02-table-ddl-converter.md)
+The SQL workspace opens one tab per database and is made of the Objects, Metadata, SQL and Result panels. Drag panels to rearrange and resize them; the layout is saved.
+
+- [SQL editor](./user/10-sql-editor.md): run, format, autocomplete, file tabs, parameters (`#{a}`, `${b}`), result download
+- [AI SQL assistant](./user/11-ai-sql-assistant.md): write, modify and fix SQL in plain words
+- [ERD](./user/12-erd.md): view, edit, save, compare history, download as an image
+- [Execution plan](./user/13-execution-plan.md)
+- [Table specification export](./user/01-table-spec-export.md)
+- [DDL export](./user/04-table-ddl-export.md)
+- [Table data export](./user/06-table-data-export.md)
+- [Convert table DDL](./user/02-table-ddl-converter.md): generate DDL for another database
+- [Table column search](./user/03-table-all-column-search.md)
+- [Code templates](./user/05-table-template-create.md): generate SQL, MyBatis statements or Java beans from a table
+- [Multi-DB SQL execution](./user/14-multi-db-sql.md)
+- Import SQL / JSON / XML files, Text Diff
+- Glossary, SQL history, a board per database
+- Notes between users (send SQL), Q&A
 
 ## Manager
 
-- User management
-- DB group management & user management
-- Q&A management
-- Glossary management
-- [DB comparison](./manager/01-db-diff.md)
-- DB usage statistics and logs
-- Data backup management
-- DDL backup management
-- SQL Job management
+- [Users and DB groups](./manager/02-user-management.md): approve sign-ups, block, DB groups
+- [SQL statistics and logs](./manager/03-sql-stats-log.md): statistics, logs, cancel running SQL
+- [DB compare](./manager/01-db-diff.md)
+- [Backup and scheduled tasks](./manager/04-backup-task.md): data / DDL backup, SQL tasks, data migration
+- Glossary, boards and Q&A management
 
-## Super Administrator
+## Administrator
 
-- Database management
-- Manager management
-- Database manager management
-- Error log management
-- JDBC provider management
+- [Databases and managers](./admin/01-database-and-manager.md): connections, connection pools, JDBC drivers, managers
+- [AI settings](./admin/02-ai-settings.md): AI providers and models
+- Error log, environment

@@ -1,31 +1,45 @@
 ---
 sidebar_position: 1
+description: "Fix VarSQL startup problems: JAVA_HOME, Java version, port conflicts and upgrading from 1.x."
 ---
 
-# Issues After Installation
+# Startup problems
 
-## JRE_HOME on Execution
+## JAVA_HOME / JRE_HOME error on startup
 
-Execution:
+If you see the following message when starting the Tomcat bundle with `apache-tomcat/bin/startup.bat` (Linux: `startup.sh`), Java could not be found.
 
-- Windows: [extracted_path]/bin/startup.bat
-- Linux: [extracted_path]/bin/startup.sh
+```
+Neither the JAVA_HOME nor the JRE_HOME environment variable is defined
+```
 
-1. This issue occurs when the JRE_HOME system variable is not registered. The log message will be:
-   "The JRE_HOME environment variable is not defined correctly. This environment variable is needed to run this program."
+### Windows
 
-2. Action:
-   Right-click on My Computer -> Click Properties -> Advanced System Settings -> Click Environment Variables
-   Click New and enter the following:
+Right-click This PC → Properties → Advanced system settings → Environment Variables → New
 
-## JAVA_HOME
+- Variable name: `JAVA_HOME`
+- Variable value: the Java 21 install path, for example `C:\Java\jdk-21`
 
-Variable Name: JAVA_HOME  
-Variable Value: [Add the Java installation path here and confirm] e.g., C:\Java\zulu  
-![alt text](./img/c7427437-5575-4a12-951e-28c9a5c7fda9.png)
+![Setting JAVA_HOME](./img/c7427437-5575-4a12-951e-28c9a5c7fda9.png)
 
-## JRE_HOME
+Open a new command prompt and start again.
 
-Variable Name: JRE_HOME  
-Variable Value: [Add the Java installation path here and confirm] e.g., C:\Java\zulu\jre  
-![alt text](./img/dcc6aea6-8b85-4b1f-8128-687fefcfe9c0.png)
+### Linux
+
+```bash
+export JAVA_HOME=/usr/lib/jvm/java-21-openjdk
+```
+
+### Use a different Java only for VarSQL
+
+Set `JAVA_HOME` in `apache-tomcat/bin/setenv.bat` (Linux: `setenv.sh`) and only VarSQL will use that Java.
+
+## It starts but the page does not open
+
+- **Java version**: check that `java -version` reports 21 or later. 2.0 does not run on Java 17 or earlier.
+- **Port conflict**: if another program uses port 8080, change `Connector port` in `apache-tomcat/conf/server.xml`.
+- **Logs**: look for errors in the `apache-tomcat/logs` folder.
+
+## It does not start after upgrading from 1.x
+
+The embedded database file of 1.x cannot be opened by 2.0 directly. See [Upgrading](../02-Installation/05-upgrade.md#from-1x-to-20).

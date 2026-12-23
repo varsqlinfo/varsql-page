@@ -1,0 +1,473 @@
+{
+  "home.meta.title": {
+    "message": "开源网页 SQL 工具"
+  },
+  "home.meta.description": {
+    "message": "VarSQL 是开源的网页 SQL 工具：在浏览器中使用 SQL 编辑器、AI SQL 助手、ERD、执行计划、导出、数据库比较和访问控制。"
+  },
+  "home.hero.badge": {
+    "message": "全新界面、AI SQL 助手、ERD、执行计划"
+  },
+  "home.hero.title": {
+    "message": "面向整个团队的网页 SQL 工具"
+  },
+  "home.hero.lead": {
+    "message": "VarSQL 让开发人员和 DBA 无需安装客户端，直接在浏览器中操作数据库。连接信息集中管理，数据库访问始终可控。"
+  },
+  "home.hero.start": {
+    "message": "开始使用"
+  },
+  "home.hero.download": {
+    "message": "下载"
+  },
+  "home.hero.meta": {
+    "message": "开源 · Apache License 2.0 · 可在 Java 21、Tomcat 或 Docker 上运行"
+  },
+  "home.hero.shotAlt": {
+    "message": "VarSQL SQL 工作区：对象列表、SQL 编辑器和结果表格"
+  },
+  "home.db.label": {
+    "message": "支持的数据库"
+  },
+  "home.features.title": {
+    "message": "数据库工作，一个浏览器搞定"
+  },
+  "home.features.lead": {
+    "message": "从简单查询到结构文档和定时备份。"
+  },
+  "home.features.new": {
+    "message": "新"
+  },
+  "home.feature.editor.title": {
+    "message": "SQL 编辑器"
+  },
+  "home.feature.editor.body": {
+    "message": "基于 Monaco 的编辑器：按数据库方言自动补全、格式化、多文件标签页、#{name} / ${name} 参数，以及每个标签页独立的结果。"
+  },
+  "home.feature.ai.title": {
+    "message": "AI SQL 助手"
+  },
+  "home.feature.ai.body": {
+    "message": "用自然语言描述需求，即可编写、修改或修复 SQL。回答不会自动应用，由您确认后再应用。"
+  },
+  "home.feature.erd.title": {
+    "message": "ERD"
+  },
+  "home.feature.erd.body": {
+    "message": "绘制 schema 的表和关系，编辑并保存图表，比较已保存的版本，并下载为 PNG 或 SVG。"
+  },
+  "home.feature.plan.title": {
+    "message": "执行计划"
+  },
+  "home.feature.plan.body": {
+    "message": "以树、表格或原文查看执行计划，并标出全表扫描和开销最大的步骤。"
+  },
+  "home.feature.export.title": {
+    "message": "导出与文档"
+  },
+  "home.feature.export.body": {
+    "message": "导出表说明书（Excel）、DDL 和表数据。查询结果可下载为 Excel、CSV、JSON 或 XML。"
+  },
+  "home.feature.compare.title": {
+    "message": "数据库比较"
+  },
+  "home.feature.compare.body": {
+    "message": "比较两个数据库或 schema 的表和其他对象，并将结果下载为 HTML、Excel 或 PDF。"
+  },
+  "home.feature.template.title": {
+    "message": "代码模板"
+  },
+  "home.feature.template.body": {
+    "message": "用自己的模板从表生成 SQL、MyBatis 语句或 Java bean，直接在对象菜单中运行。"
+  },
+  "home.feature.multidb.title": {
+    "message": "多数据库 SQL 执行"
+  },
+  "home.feature.multidb.body": {
+    "message": "在多个数据库上同时运行同一条 SQL，并排查看各自的结果。"
+  },
+  "home.feature.schedule.title": {
+    "message": "备份与调度"
+  },
+  "home.feature.schedule.body": {
+    "message": "用 cron 表达式调度数据和 DDL 备份、SQL 任务和数据迁移，并查看运行历史。"
+  },
+  "home.feature.access.title": {
+    "message": "访问控制与审计"
+  },
+  "home.feature.access.body": {
+    "message": "数据库账号只保存在服务器上。按用户或组授予数据库权限，并查看 SQL 日志和统计。"
+  },
+  "home.show.erd.title": {
+    "message": "一眼看懂 schema"
+  },
+  "home.show.erd.body": {
+    "message": "打开任何有权限的 schema 的 ERD。关系来自外键；对于没有外键的数据库，可以按列名推断。"
+  },
+  "home.show.erd.p1": {
+    "message": "编辑表、列和关系并保存"
+  },
+  "home.show.erd.p2": {
+    "message": "每次保存都会保留可比较的版本"
+  },
+  "home.show.erd.p3": {
+    "message": "下载为 PNG 或 SVG"
+  },
+  "home.show.erd.alt": {
+    "message": "示例数据库的 ERD"
+  },
+  "home.show.plan.title": {
+    "message": "提前发现慢查询"
+  },
+  "home.show.plan.body": {
+    "message": "查看所选语句的执行计划。只有在您请求时才获取，获取后会回滚。"
+  },
+  "home.show.plan.p1": {
+    "message": "预估计划和实际计划"
+  },
+  "home.show.plan.p2": {
+    "message": "全表扫描警告"
+  },
+  "home.show.plan.p3": {
+    "message": "树、表格和原文视图"
+  },
+  "home.show.plan.alt": {
+    "message": "显示全表扫描的执行计划标签页"
+  },
+  "home.show.stats.title": {
+    "message": "了解谁执行了什么"
+  },
+  "home.show.stats.body": {
+    "message": "管理者可以按日期、命令类型和用户查看 SQL 执行次数，打开每条语句的日志，或取消仍在运行的语句。"
+  },
+  "home.show.stats.p1": {
+    "message": "按数据库查看 SQL 统计和日志"
+  },
+  "home.show.stats.p2": {
+    "message": "批准或阻止用户和数据库"
+  },
+  "home.show.stats.p3": {
+    "message": "团队的术语表、公告板和问答"
+  },
+  "home.show.stats.alt": {
+    "message": "SQL 统计图表"
+  },
+  "home.roles.title": {
+    "message": "一个工具，三种角色"
+  },
+  "home.roles.lead": {
+    "message": "每个人只能看到其角色允许的界面和数据库。"
+  },
+  "home.role.user.name": {
+    "message": "用户"
+  },
+  "home.role.user.summary": {
+    "message": "在被授权的数据库上工作。"
+  },
+  "home.role.user.i1": {
+    "message": "运行、格式化和保存 SQL"
+  },
+  "home.role.user.i2": {
+    "message": "AI SQL 助手、ERD、执行计划"
+  },
+  "home.role.user.i3": {
+    "message": "导出说明书、DDL 和数据"
+  },
+  "home.role.user.i4": {
+    "message": "术语表、SQL 历史、公告板和便签"
+  },
+  "home.role.manager.name": {
+    "message": "管理者"
+  },
+  "home.role.manager.summary": {
+    "message": "管理用户和分配给自己的数据库。"
+  },
+  "home.role.manager.i1": {
+    "message": "批准用户，管理数据库组"
+  },
+  "home.role.manager.i2": {
+    "message": "SQL 统计、日志和运行中的 SQL"
+  },
+  "home.role.manager.i3": {
+    "message": "数据库比较、术语表、公告板、问答"
+  },
+  "home.role.manager.i4": {
+    "message": "备份、SQL 任务、数据迁移"
+  },
+  "home.role.admin.name": {
+    "message": "管理员"
+  },
+  "home.role.admin.summary": {
+    "message": "管理连接和系统本身。"
+  },
+  "home.role.admin.i1": {
+    "message": "数据库连接和连接池"
+  },
+  "home.role.admin.i2": {
+    "message": "JDBC 驱动"
+  },
+  "home.role.admin.i3": {
+    "message": "管理者及其负责的数据库"
+  },
+  "home.role.admin.i4": {
+    "message": "AI 提供商和模型、错误日志"
+  },
+  "home.start.title": {
+    "message": "几分钟即可运行"
+  },
+  "home.start.body": {
+    "message": "启动服务器，在浏览器中打开地址，按安装界面操作：管理员账号、站点设置和可选的示例数据库。"
+  },
+  "home.start.guide": {
+    "message": "阅读安装指南"
+  },
+  "home.start.tab.tomcat": {
+    "message": "Tomcat 捆绑包"
+  },
+  "home.closing.title": {
+    "message": "用示例数据库试用 VarSQL"
+  },
+  "home.closing.lead": {
+    "message": "免费且开源。欢迎提交 issue 和 pull request。"
+  },
+  "home.closing.download": {
+    "message": "下载最新版本"
+  },
+  "home.closing.docs": {
+    "message": "阅读文档"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "关闭"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "回到顶部"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "复制成功"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "复制"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "复制代码到剪贴板"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "切换自动换行"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "折叠侧边栏分类 '{label}'"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "展开侧边栏分类 '{label}'"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "页面已崩溃。"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "重试"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "主导航"
+  },
+  "theme.NotFound.p1": {
+    "message": "我们找不到您要找的页面。"
+  },
+  "theme.NotFound.p2": {
+    "message": "请联系原始链接来源网站的所有者，并告知他们链接已损坏。"
+  },
+  "theme.NotFound.title": {
+    "message": "找不到页面"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "本页总览"
+  },
+  "theme.admonition.caution": {
+    "message": "警告"
+  },
+  "theme.admonition.danger": {
+    "message": "危险"
+  },
+  "theme.admonition.info": {
+    "message": "信息"
+  },
+  "theme.admonition.note": {
+    "message": "备注"
+  },
+  "theme.admonition.tip": {
+    "message": "提示"
+  },
+  "theme.admonition.warning": {
+    "message": "注意"
+  },
+  "theme.blog.archive.description": {
+    "message": "历史博文"
+  },
+  "theme.blog.archive.title": {
+    "message": "历史博文"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "This author has not written any posts yet."
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "Authors"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "View All Authors"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "博文列表分页导航"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "较新的博文"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "较旧的博文"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "博文分页导航"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "较新一篇"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "较旧一篇"
+  },
+  "theme.blog.post.plurals": {
+    "message": "{count} 篇博文"
+  },
+  "theme.blog.post.readMore": {
+    "message": "阅读更多"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "阅读 {title} 的全文"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "阅读需 {readingTime} 分钟"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "最近博文导航"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} 含有标签「{tagName}」"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "切换浅色/暗黑模式（当前为{mode}）"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "暗黑模式"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "浅色模式"
+  },
+  "theme.common.editThisPage": {
+    "message": "编辑此页"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "{heading}的直接链接"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "跳到主要内容"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "This page is a draft. It will only be visible in dev and be excluded from the production build."
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "Draft page"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "此页面未列出。搜索引擎不会对其索引，只有拥有直接链接的用户才能访问。"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "未列出页"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "{count} 个项目"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "主页面"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "页面路径"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "文件选项卡"
+  },
+  "theme.docs.paginator.next": {
+    "message": "下一页"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "上一页"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "关闭导航栏"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "收起侧边栏"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "收起侧边栏"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "展开侧边栏"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "展开侧边栏"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "文档侧边栏"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "切换导航栏"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged}「{tagName}」"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "{count} 篇文档带有标签"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "版本：{versionLabel}"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "最新版本"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "最新的文档请参阅 {latestVersionLink} ({versionLabel})。"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "此为 {siteTitle} {versionLabel} 版的文档，现已不再积极维护。"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "此为 {siteTitle} {versionLabel} 版尚未发行的文档。"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": "于 {date} "
+  },
+  "theme.lastUpdated.byUser": {
+    "message": "由 {user} "
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "最后{byUser}{atDate}更新"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "选择语言"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← 回到主菜单"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "选择版本"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "标签："
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "查看所有标签"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "标签"
+  }
+}

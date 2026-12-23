@@ -1,0 +1,239 @@
+{
+  "home.meta.title": {
+    "message": "オープンソースの Web SQL ツール"
+  },
+  "home.meta.description": {
+    "message": "VarSQL はオープンソースの Web SQL ツールです。SQL エディタ、AI SQL アシスタント、ERD、実行計画、エクスポート、DB 比較、アクセス管理をブラウザで利用できます。"
+  },
+  "home.hero.badge": {
+    "message": "新しい画面、AI SQL アシスタント、ERD、実行計画"
+  },
+  "home.hero.title": {
+    "message": "チーム全員のための Web SQL ツール"
+  },
+  "home.hero.lead": {
+    "message": "VarSQL を使えば、開発者や DBA はクライアントをインストールせずにブラウザからデータベースを操作できます。接続情報を一か所で管理するため、アクセスを統制できます。"
+  },
+  "home.hero.start": {
+    "message": "はじめる"
+  },
+  "home.hero.download": {
+    "message": "ダウンロード"
+  },
+  "home.hero.meta": {
+    "message": "オープンソース · Apache License 2.0 · Java 21、Tomcat または Docker で動作"
+  },
+  "home.hero.shotAlt": {
+    "message": "VarSQL の SQL 作業画面：オブジェクト一覧、SQL エディタ、結果グリッド"
+  },
+  "home.db.label": {
+    "message": "対応データベース"
+  },
+  "home.features.title": {
+    "message": "データベース作業をブラウザひとつで"
+  },
+  "home.features.lead": {
+    "message": "簡単な照会からスキーマ文書、定期バックアップまで。"
+  },
+  "home.features.new": {
+    "message": "新機能"
+  },
+  "home.feature.editor.title": {
+    "message": "SQL エディタ"
+  },
+  "home.feature.editor.body": {
+    "message": "Monaco ベースのエディタ。DB の方言に合わせた自動補完、フォーマット、複数のファイルタブ、#{name} / ${name} パラメータ、タブごとの結果に対応します。"
+  },
+  "home.feature.ai.title": {
+    "message": "AI SQL アシスタント"
+  },
+  "home.feature.ai.body": {
+    "message": "やりたいことを文章で書くだけで、SQL の作成・修正・エラー修正ができます。回答は自動では適用されず、確認してから適用します。"
+  },
+  "home.feature.erd.title": {
+    "message": "ERD"
+  },
+  "home.feature.erd.body": {
+    "message": "スキーマのテーブルとリレーションを描画し、編集・保存し、保存したバージョンを比較し、PNG / SVG でダウンロードできます。"
+  },
+  "home.feature.plan.title": {
+    "message": "実行計画"
+  },
+  "home.feature.plan.body": {
+    "message": "実行計画をツリー、表、原文で表示します。テーブルのフルスキャンと最もコストの高いステップを強調します。"
+  },
+  "home.feature.export.title": {
+    "message": "エクスポートと文書"
+  },
+  "home.feature.export.body": {
+    "message": "テーブル定義書（Excel）、DDL、テーブルデータをエクスポートします。照会結果は Excel、CSV、JSON、XML でダウンロードできます。"
+  },
+  "home.feature.compare.title": {
+    "message": "DB 比較"
+  },
+  "home.feature.compare.body": {
+    "message": "2 つのデータベースまたはスキーマのテーブルやオブジェクトを比較し、結果を HTML、Excel、PDF でダウンロードします。"
+  },
+  "home.feature.template.title": {
+    "message": "コードテンプレート"
+  },
+  "home.feature.template.body": {
+    "message": "独自のテンプレートでテーブルから SQL、MyBatis 文、Java bean を生成します。オブジェクトメニューからすぐ実行できます。"
+  },
+  "home.feature.multidb.title": {
+    "message": "複数 DB への SQL 実行"
+  },
+  "home.feature.multidb.body": {
+    "message": "同じ SQL を複数のデータベースで同時に実行し、結果を並べて確認します。"
+  },
+  "home.feature.schedule.title": {
+    "message": "バックアップとスケジュール"
+  },
+  "home.feature.schedule.body": {
+    "message": "データ / DDL バックアップ、SQL タスク、データ移行を cron 式でスケジュールし、実行履歴を確認します。"
+  },
+  "home.feature.access.title": {
+    "message": "アクセス管理と監査"
+  },
+  "home.feature.access.body": {
+    "message": "DB アカウントはサーバーにだけ保存します。ユーザーまたはグループ単位で DB を許可し、SQL ログと統計を確認します。"
+  },
+  "home.show.erd.title": {
+    "message": "スキーマをひと目で把握"
+  },
+  "home.show.erd.body": {
+    "message": "アクセスできるスキーマの ERD を開きます。リレーションは外部キーから描画し、外部キーのない DB ではカラム名から推定できます。"
+  },
+  "home.show.erd.p1": {
+    "message": "テーブル、カラム、リレーションを編集して保存"
+  },
+  "home.show.erd.p2": {
+    "message": "保存のたびに比較できるバージョンが残ります"
+  },
+  "home.show.erd.p3": {
+    "message": "PNG / SVG でダウンロード"
+  },
+  "home.show.erd.alt": {
+    "message": "サンプルデータベースの ERD"
+  },
+  "home.show.plan.title": {
+    "message": "遅いクエリを事前に発見"
+  },
+  "home.show.plan.body": {
+    "message": "選択した文の実行計画を表示します。実行計画は要求したときだけ取得し、取得後はロールバックします。"
+  },
+  "home.show.plan.p1": {
+    "message": "予想実行計画と実際の実行計画"
+  },
+  "home.show.plan.p2": {
+    "message": "フルスキャンの警告"
+  },
+  "home.show.plan.p3": {
+    "message": "ツリー / 表 / 原文表示"
+  },
+  "home.show.plan.alt": {
+    "message": "フルスキャンを示す実行計画タブ"
+  },
+  "home.show.stats.title": {
+    "message": "誰が何を実行したかを把握"
+  },
+  "home.show.stats.body": {
+    "message": "マネージャーは日別、コマンド種別、ユーザー別の SQL 実行数を確認し、各文のログを開いたり、実行中の SQL をキャンセルしたりできます。"
+  },
+  "home.show.stats.p1": {
+    "message": "DB ごとの SQL 統計とログ"
+  },
+  "home.show.stats.p2": {
+    "message": "ユーザーや DB の承認 / ブロック"
+  },
+  "home.show.stats.p3": {
+    "message": "チームのための用語集、掲示板、Q&A"
+  },
+  "home.show.stats.alt": {
+    "message": "SQL 統計チャート"
+  },
+  "home.roles.title": {
+    "message": "ひとつのツール、3 つの役割"
+  },
+  "home.roles.lead": {
+    "message": "役割に応じて許可された画面とデータベースだけが表示されます。"
+  },
+  "home.role.user.name": {
+    "message": "ユーザー"
+  },
+  "home.role.user.summary": {
+    "message": "許可されたデータベースで作業します。"
+  },
+  "home.role.user.i1": {
+    "message": "SQL の実行、フォーマット、保存"
+  },
+  "home.role.user.i2": {
+    "message": "AI SQL アシスタント、ERD、実行計画"
+  },
+  "home.role.user.i3": {
+    "message": "定義書、DDL、データのエクスポート"
+  },
+  "home.role.user.i4": {
+    "message": "用語集、SQL 履歴、掲示板、メモ"
+  },
+  "home.role.manager.name": {
+    "message": "マネージャー"
+  },
+  "home.role.manager.summary": {
+    "message": "ユーザーと担当データベースを管理します。"
+  },
+  "home.role.manager.i1": {
+    "message": "ユーザーの承認、DB グループの管理"
+  },
+  "home.role.manager.i2": {
+    "message": "SQL 統計、ログ、実行中の SQL"
+  },
+  "home.role.manager.i3": {
+    "message": "DB 比較、用語集、掲示板、Q&A"
+  },
+  "home.role.manager.i4": {
+    "message": "バックアップ、SQL タスク、データ移行"
+  },
+  "home.role.admin.name": {
+    "message": "管理者"
+  },
+  "home.role.admin.summary": {
+    "message": "接続情報とシステムを管理します。"
+  },
+  "home.role.admin.i1": {
+    "message": "DB 接続情報とコネクションプール"
+  },
+  "home.role.admin.i2": {
+    "message": "JDBC ドライバ"
+  },
+  "home.role.admin.i3": {
+    "message": "マネージャーと担当 DB"
+  },
+  "home.role.admin.i4": {
+    "message": "AI プロバイダとモデル、エラーログ"
+  },
+  "home.start.title": {
+    "message": "数分で使い始められます"
+  },
+  "home.start.body": {
+    "message": "サーバーを起動し、ブラウザでアドレスを開いてセットアップ画面に従います。管理者アカウント、サイト設定、サンプル DB（任意）の順です。"
+  },
+  "home.start.guide": {
+    "message": "インストールガイドを読む"
+  },
+  "home.start.tab.tomcat": {
+    "message": "Tomcat 同梱版"
+  },
+  "home.closing.title": {
+    "message": "サンプル DB で VarSQL を試す"
+  },
+  "home.closing.lead": {
+    "message": "無料のオープンソースです。Issue と Pull Request を歓迎します。"
+  },
+  "home.closing.download": {
+    "message": "最新版をダウンロード"
+  },
+  "home.closing.docs": {
+    "message": "ドキュメントを読む"
+  }
+}

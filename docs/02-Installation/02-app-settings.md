@@ -1,25 +1,60 @@
 ---
 sidebar_position: 3
+description: "The VarSQL setup screen: administrator account, site settings, meta database and example database."
 ---
 
-# App Setup
+# First-time setup
 
-## Start Installation
+The first time you open VarSQL, the setup screen appears. It takes only a few inputs.
 
-![19ea91b137ddefae79544066f5e59a3c.png](./img/19ea91b137ddefae79544066f5e59a3c.png)
+## 1. Start
 
-## Administrator Information Setup
+Check the install path and choose the interface language.
 
-![76b29e411b835f277ebeef313a2638c2.png](./img/76b29e411b835f277ebeef313a2638c2.png)
+## 2. Administrator account
 
-## App Configuration
+Create the administrator account you will first log in with. The password must be at least 3 characters, contain both letters and digits, and differ from the ID.
 
-![11e0eb3678345e7d1054a4d5cad1df74.png](./img/11e0eb3678345e7d1054a4d5cad1df74.png)
+## 3. Site settings
 
-## Installation Complete
+| Item | Description |
+| --- | --- |
+| Data path | Where uploaded files are stored. Defaults to the install path |
+| Charset | `UTF-8` by default |
+| File retention (days) | How long exported / imported files are kept |
+| Meta DB | The database for VarSQL's own data (users, connections and so on). Embedded H2 by default |
 
-![5bb6583dcc4597c6f7f9c79ed77cb774.png](./img/5bb6583dcc4597c6f7f9c79ed77cb774.png)
+### Using a meta DB other than H2
 
-## Restart Application
+The default, embedded H2, needs no preparation. To use another database, prepare the following first.
 
-![f25366a85bf44cc69ea853f5b619905b.png](./img/f25366a85bf44cc69ea853f5b619905b.png)
+- An empty database (schema) and an account that can create tables and sequences
+- The JDBC driver jar on the server class path (`lib` for Tomcat), in place before the server starts
+
+| Type | JDBC URL example |
+| --- | --- |
+| MySQL | `jdbc:mysql://localhost:3306/varsql` |
+| MariaDB | `jdbc:mariadb://localhost:3306/varsql` |
+| Oracle | `jdbc:oracle:thin:@localhost:1521/ORCLPDB1` |
+| SQL Server | `jdbc:sqlserver://localhost:1433;databaseName=varsql;encrypt=false` |
+| PostgreSQL | `jdbc:postgresql://localhost:5432/varsql` |
+| CUBRID | `jdbc:cubrid:localhost:33000:varsql:::?charset=UTF-8` |
+| Tibero | `jdbc:tibero:thin:@localhost:8629:tibero` |
+
+:::caution
+Meta databases other than H2 have not been fully verified on real servers yet. Try a test installation before using one in production.
+:::
+
+## 4. Example database
+
+Choose whether to create an example database (`testdb`) so you can try SQL right away.
+
+## 5. Review and install
+
+Review what you entered and press **Install**. Use **Edit** to go back to a step.
+
+## 6. Restart the server
+
+When the installation finishes, restart the server and log in with the administrator account.
+
+To use AI features, register an API key in [AI settings](../03-feature/admin/02-ai-settings.md) after logging in.

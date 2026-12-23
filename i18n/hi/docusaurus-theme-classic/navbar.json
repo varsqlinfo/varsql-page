@@ -1,0 +1,23 @@
+{
+  "title": {
+    "message": "VarSQL"
+  },
+  "logo.alt": {
+    "message": "VarSQL"
+  },
+  "item.label.Docs": {
+    "message": "दस्तावेज़"
+  },
+  "item.label.Features": {
+    "message": "सुविधाएँ"
+  },
+  "item.label.Install": {
+    "message": "इंस्टॉल"
+  },
+  "item.label.Download": {
+    "message": "डाउनलोड"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub"
+  }
+}

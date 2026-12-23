@@ -1,35 +1,19 @@
 ---
-sidebar_position: 1
+sidebar_position: 5
+description: "Export a table specification document to Excel from your database with VarSQL."
 ---
 
-# Export Table Specification
+# Table specification export
 
-## Export Specification
+Creates a table specification as an Excel file.
 
-![11b3c6255fb7d4dfcc019c5409600b09.png](./img/11b3c6255fb7d4dfcc019c5409600b09.png)
+1. Open **Tools → Export → Table specification**.
+2. Enter the options.
+   - File name: the name of the specification file
+   - Table definition: whether to include a summary list of the exported tables
+   - Multiple sheets: one sheet per table, or all tables on one sheet
+3. Choose the tables to export. Add them from the left list and reorder them on the right.
+4. Choose the column fields to export. Check to include, drag to reorder, and edit the title and width.
+5. Download.
 
-Go to Tools -> Export -> Click on Table Specification
-
-## Input Information
-
-![5c974ba346d120f7c64352ec8716a8da.png](./img/5c974ba346d120f7c64352ec8716a8da.png)
-
-- File Name: Specification file name
-- Table Definition: Whether to add a summary of the exported table information
-- Multiple Sheets for Tables: Whether to export the table specification as multiple sheets or a single sheet
-
-Click Next
-
-## Select Table
-
-![9e9f7e5cd05c81542e0b9fe0105ee092.png](./img/9e9f7e5cd05c81542e0b9fe0105ee092.png)
-
-Select table
-
-Click Next
-
-## Export Column Information
-
-![df16f2ed2b796cf1e6ba3eea4ea3d5d1.png](./img/df16f2ed2b796cf1e6ba3eea4ea3d5d1.png)
-
-Select columns to export -> Click Finish
+The last settings you used are saved and restored the next time you open the dialog.

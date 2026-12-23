@@ -1,49 +1,35 @@
 ---
-sidebar_position: 1
+sidebar_position: 3
+description: "Compare tables and objects between two databases or schemas and download the result as HTML, Excel or PDF."
 ---
 
-# DB Object Comparison
+# DB compare
 
-## Table Comparison
+Compares the objects of two databases (or two schemas). Use it to find the differences between development and production.
 
-Select **DB Comparison** menu  
-![99dfc843ec1f9ef2570cdcffa5586b03.png](./img/99dfc843ec1f9ef2570cdcffa5586b03.png)
+## Comparing
 
-- Source: Source DB
-- Schema: Source Schema
-- Target: DB to compare
-- Schema: Schema to compare
-- Object: Table
+Open **DB compare** in the Manager screen.
 
-Click the Compare button
+| Item | Description |
+| --- | --- |
+| Source / schema | The database and schema to compare from |
+| Target / schema | The database and schema to compare with |
+| Object | Tables or another object type |
 
-## Table Comparison Results
+Press **Compare** to see the object lists of both sides and the result.
 
-### Comparing Tables with the Same Name
+## Result
 
-![97199a5cb9c7ebbccda29e5d83726094.png](./img/97199a5cb9c7ebbccda29e5d83726094.png)
+Objects fall into **different / missing in target / missing in source / same**. Click a status to filter by it.
 
-1. Select the source table
-2. Check the comparison information on the right
+- **Tables**: columns of both sides are shown side by side with different cells highlighted. Columns that exist on only one side are marked.
+- **Other objects**: the difference of their DDL is shown.
 
-### Comparing Tables with Different Names in DB
+### Comparing objects with different names
 
-![a5e38a601dc60a7478f2fdd6fa461036.png](./img/a5e38a601dc60a7478f2fdd6fa461036.png)
+To compare two objects whose names differ, select one on each side and press **Select compare**. **Reverse compare** swaps source and target.
 
-1. Select the source table
-2. Select the target table
-3. Click Select Compare
-4. Check the comparison information on the right
+## Downloading the result
 
-## Comparing Objects Other Than Tables
-
-![7207c584095597136b6412894f5b24ab.png](./img/7207c584095597136b6412894f5b24ab.png)
-
-- Source: Source DB
-- Schema: Source Schema
-- Target: DB to compare
-- Schema: Schema to compare
-- Object: Select object other than table
-
-1. Select the source comparison object
-2. Check the comparison information on the right
+Download the comparison as **HTML**, **Excel** or **PDF** to share it.

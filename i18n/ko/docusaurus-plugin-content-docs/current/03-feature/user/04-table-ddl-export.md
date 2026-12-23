@@ -1,33 +1,15 @@
 ---
-sidebar_position: 4
+sidebar_position: 6
+description: "VarSQL 로 테이블, 뷰 등 스키마 객체의 DDL 을 내보내는 방법."
 ---
 
 # DDL 내보내기
 
-## DDL 내보내기
+스키마 객체의 DDL 을 파일로 내려받습니다.
 
-![f07ae96492b7bdbc6345137c2872172d.png](./img/f07ae96492b7bdbc6345137c2872172d.png)
-도구-> 내보내기 -> DDL
+1. **도구 → 내보내기 → DDL** 을 엽니다.
+2. 파일명을 입력합니다.
+3. 객체 유형 탭(테이블, 뷰, 함수 등)마다 내보낼 객체를 체크합니다. 체크는 탭을 오가도 유지됩니다.
+4. 내려받습니다.
 
-## 내보내기 정보 입력
-
-![bae3a394802250f4aaaff59fe74dfad7.png](./img/bae3a394802250f4aaaff59fe74dfad7.png)
-
-- 파일명 : 내보내기 파일명 입력
-
-다음
-
-## 내보내기할 Object 선택
-
-![5e46f302a20f6fe15474f80cc57314cd.png](./img/5e46f302a20f6fe15474f80cc57314cd.png)
-
-다음
-
-## 내보내기 항목 선택
-
-![f0c2d5403f694e78b94bb655364709b8.png](./img/f0c2d5403f694e78b94bb655364709b8.png)
-
-완료
-
-DDL 확인
-![e316a9dc720c96c10be8bf258a2d4afd.png](./img/e316a9dc720c96c10be8bf258a2d4afd.png)
+객체 하나의 DDL 은 내려받지 않고도 메타 정보 패널의 **DDL** 탭에서 볼 수 있습니다.

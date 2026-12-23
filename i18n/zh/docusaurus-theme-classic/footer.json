@@ -1,0 +1,38 @@
+{
+  "link.title.Docs": {
+    "message": "文档"
+  },
+  "link.title.Community": {
+    "message": "社区"
+  },
+  "link.title.More": {
+    "message": "更多"
+  },
+  "link.item.label.Introduction": {
+    "message": "简介"
+  },
+  "link.item.label.Installation": {
+    "message": "安装"
+  },
+  "link.item.label.Features": {
+    "message": "功能"
+  },
+  "link.item.label.License": {
+    "message": "许可证"
+  },
+  "link.item.label.Issues": {
+    "message": "Issues"
+  },
+  "link.item.label.Stack Overflow": {
+    "message": "Stack Overflow"
+  },
+  "link.item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "link.item.label.Releases": {
+    "message": "发布版本"
+  },
+  "link.item.label.Docker Hub": {
+    "message": "Docker Hub"
+  }
+}

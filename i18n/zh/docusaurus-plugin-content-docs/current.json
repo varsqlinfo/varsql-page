@@ -1,0 +1,23 @@
+{
+  "version.label": {
+    "message": "Next"
+  },
+  "sidebar.tutorialSidebar.category.Installation": {
+    "message": "安装"
+  },
+  "sidebar.tutorialSidebar.category.Features": {
+    "message": "功能"
+  },
+  "sidebar.tutorialSidebar.category.User": {
+    "message": "用户"
+  },
+  "sidebar.tutorialSidebar.category.Manager": {
+    "message": "管理者"
+  },
+  "sidebar.tutorialSidebar.category.Administrator": {
+    "message": "管理员"
+  },
+  "sidebar.tutorialSidebar.category.Troubleshooting": {
+    "message": "故障排除"
+  }
+}

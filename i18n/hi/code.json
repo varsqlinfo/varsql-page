@@ -1,0 +1,239 @@
+{
+  "home.meta.title": {
+    "message": "ओपन सोर्स वेब SQL टूल"
+  },
+  "home.meta.description": {
+    "message": "VarSQL एक ओपन सोर्स वेब SQL टूल है: ब्राउज़र में SQL एडिटर, AI SQL सहायक, ERD, एक्ज़ीक्यूशन प्लान, एक्सपोर्ट, DB तुलना और एक्सेस कंट्रोल।"
+  },
+  "home.hero.badge": {
+    "message": "नया इंटरफ़ेस, AI SQL सहायक, ERD और एक्ज़ीक्यूशन प्लान"
+  },
+  "home.hero.title": {
+    "message": "आपकी पूरी टीम के लिए वेब SQL टूल"
+  },
+  "home.hero.lead": {
+    "message": "VarSQL के साथ डेवलपर और DBA बिना कोई क्लाइंट इंस्टॉल किए ब्राउज़र से डेटाबेस पर काम कर सकते हैं। कनेक्शन एक ही जगह प्रबंधित होते हैं, इसलिए एक्सेस नियंत्रण में रहता है।"
+  },
+  "home.hero.start": {
+    "message": "शुरू करें"
+  },
+  "home.hero.download": {
+    "message": "डाउनलोड"
+  },
+  "home.hero.meta": {
+    "message": "ओपन सोर्स · Apache License 2.0 · Java 21, Tomcat या Docker पर चलता है"
+  },
+  "home.hero.shotAlt": {
+    "message": "VarSQL SQL वर्कस्पेस: ऑब्जेक्ट सूची, SQL एडिटर और परिणाम ग्रिड"
+  },
+  "home.db.label": {
+    "message": "समर्थित डेटाबेस"
+  },
+  "home.features.title": {
+    "message": "डेटाबेस का हर काम, ब्राउज़र में"
+  },
+  "home.features.lead": {
+    "message": "एक त्वरित क्वेरी से लेकर स्कीमा दस्तावेज़ और निर्धारित बैकअप तक।"
+  },
+  "home.features.new": {
+    "message": "नया"
+  },
+  "home.feature.editor.title": {
+    "message": "SQL एडिटर"
+  },
+  "home.feature.editor.body": {
+    "message": "Monaco आधारित एडिटर: डेटाबेस डायलेक्ट के अनुसार ऑटोकम्प्लीट, फ़ॉर्मैटिंग, कई फ़ाइल टैब, #{name} / ${name} पैरामीटर और हर टैब के अलग परिणाम।"
+  },
+  "home.feature.ai.title": {
+    "message": "AI SQL सहायक"
+  },
+  "home.feature.ai.body": {
+    "message": "सामान्य भाषा में बताइए कि क्या चाहिए और SQL लिखवाइए, बदलवाइए या ठीक करवाइए। उत्तर अपने आप लागू नहीं होते — आप जाँचकर लागू करते हैं।"
+  },
+  "home.feature.erd.title": {
+    "message": "ERD"
+  },
+  "home.feature.erd.body": {
+    "message": "स्कीमा की टेबल और संबंध बनाइए, डायग्राम संपादित करके सहेजिए, सहेजे गए संस्करणों की तुलना कीजिए और PNG या SVG के रूप में डाउनलोड कीजिए।"
+  },
+  "home.feature.plan.title": {
+    "message": "एक्ज़ीक्यूशन प्लान"
+  },
+  "home.feature.plan.body": {
+    "message": "प्लान को ट्री, टेबल या मूल पाठ के रूप में देखिए। फ़ुल टेबल स्कैन और सबसे महँगा चरण हाइलाइट होता है।"
+  },
+  "home.feature.export.title": {
+    "message": "एक्सपोर्ट और दस्तावेज़"
+  },
+  "home.feature.export.body": {
+    "message": "टेबल स्पेसिफ़िकेशन (Excel), DDL और टेबल डेटा एक्सपोर्ट। क्वेरी परिणाम Excel, CSV, JSON या XML में डाउनलोड कीजिए।"
+  },
+  "home.feature.compare.title": {
+    "message": "DB तुलना"
+  },
+  "home.feature.compare.body": {
+    "message": "दो डेटाबेस या स्कीमा की टेबल और अन्य ऑब्जेक्ट की तुलना कीजिए और परिणाम HTML, Excel या PDF में डाउनलोड कीजिए।"
+  },
+  "home.feature.template.title": {
+    "message": "कोड टेम्पलेट"
+  },
+  "home.feature.template.body": {
+    "message": "अपने टेम्पलेट से किसी टेबल से SQL, MyBatis स्टेटमेंट या Java bean बनाइए, सीधे ऑब्जेक्ट मेनू से।"
+  },
+  "home.feature.multidb.title": {
+    "message": "कई DB पर SQL चलाना"
+  },
+  "home.feature.multidb.body": {
+    "message": "एक ही SQL कई डेटाबेस पर एक साथ चलाइए और हर परिणाम साथ-साथ देखिए।"
+  },
+  "home.feature.schedule.title": {
+    "message": "बैकअप और शेड्यूलिंग"
+  },
+  "home.feature.schedule.body": {
+    "message": "डेटा और DDL बैकअप, SQL टास्क और डेटा माइग्रेशन को cron एक्सप्रेशन से शेड्यूल कीजिए और रन इतिहास देखिए।"
+  },
+  "home.feature.access.title": {
+    "message": "एक्सेस कंट्रोल और ऑडिट"
+  },
+  "home.feature.access.body": {
+    "message": "डेटाबेस खाते सर्वर पर ही रहते हैं। उपयोगकर्ता या समूह के अनुसार डेटाबेस दीजिए और SQL लॉग व आँकड़े देखिए।"
+  },
+  "home.show.erd.title": {
+    "message": "स्कीमा को एक नज़र में समझें"
+  },
+  "home.show.erd.body": {
+    "message": "जिस भी स्कीमा तक आपकी पहुँच है उसका ERD खोलिए। संबंध फ़ॉरेन की से आते हैं, और जिन डेटाबेस में वे नहीं हैं वहाँ कॉलम नाम से अनुमान लगाया जा सकता है।"
+  },
+  "home.show.erd.p1": {
+    "message": "टेबल, कॉलम और संबंध संपादित करके सहेजें"
+  },
+  "home.show.erd.p2": {
+    "message": "हर बार सहेजने पर तुलना योग्य संस्करण रहता है"
+  },
+  "home.show.erd.p3": {
+    "message": "PNG या SVG के रूप में डाउनलोड"
+  },
+  "home.show.erd.alt": {
+    "message": "उदाहरण डेटाबेस का ERD"
+  },
+  "home.show.plan.title": {
+    "message": "धीमी क्वेरी पहले ही पकड़ें"
+  },
+  "home.show.plan.body": {
+    "message": "चुने हुए स्टेटमेंट का एक्ज़ीक्यूशन प्लान माँगिए। प्लान केवल माँगने पर लिया जाता है और बाद में रोलबैक कर दिया जाता है।"
+  },
+  "home.show.plan.p1": {
+    "message": "अनुमानित और वास्तविक प्लान"
+  },
+  "home.show.plan.p2": {
+    "message": "फ़ुल टेबल स्कैन की चेतावनी"
+  },
+  "home.show.plan.p3": {
+    "message": "ट्री, टेबल और मूल पाठ दृश्य"
+  },
+  "home.show.plan.alt": {
+    "message": "फ़ुल टेबल स्कैन दिखाता एक्ज़ीक्यूशन प्लान टैब"
+  },
+  "home.show.stats.title": {
+    "message": "जानें किसने क्या चलाया"
+  },
+  "home.show.stats.body": {
+    "message": "मैनेजर प्रतिदिन, कमांड प्रकार और उपयोगकर्ता के अनुसार SQL रन देखते हैं, हर स्टेटमेंट का लॉग खोल सकते हैं या चल रहे स्टेटमेंट को रद्द कर सकते हैं।"
+  },
+  "home.show.stats.p1": {
+    "message": "हर डेटाबेस के SQL आँकड़े और लॉग"
+  },
+  "home.show.stats.p2": {
+    "message": "उपयोगकर्ताओं और डेटाबेस को स्वीकृत या ब्लॉक करें"
+  },
+  "home.show.stats.p3": {
+    "message": "टीम के लिए शब्दावली, बोर्ड और प्रश्नोत्तर"
+  },
+  "home.show.stats.alt": {
+    "message": "SQL आँकड़ों के चार्ट"
+  },
+  "home.roles.title": {
+    "message": "एक टूल, तीन भूमिकाएँ"
+  },
+  "home.roles.lead": {
+    "message": "हर व्यक्ति को केवल वही स्क्रीन और डेटाबेस दिखते हैं जिनकी उसकी भूमिका अनुमति देती है।"
+  },
+  "home.role.user.name": {
+    "message": "उपयोगकर्ता"
+  },
+  "home.role.user.summary": {
+    "message": "जिन डेटाबेस की अनुमति मिली है उन पर काम करता है।"
+  },
+  "home.role.user.i1": {
+    "message": "SQL चलाना, फ़ॉर्मैट करना और सहेजना"
+  },
+  "home.role.user.i2": {
+    "message": "AI SQL सहायक, ERD, एक्ज़ीक्यूशन प्लान"
+  },
+  "home.role.user.i3": {
+    "message": "स्पेसिफ़िकेशन, DDL और डेटा एक्सपोर्ट"
+  },
+  "home.role.user.i4": {
+    "message": "शब्दावली, SQL इतिहास, बोर्ड और नोट"
+  },
+  "home.role.manager.name": {
+    "message": "मैनेजर"
+  },
+  "home.role.manager.summary": {
+    "message": "उपयोगकर्ताओं और अपने ज़िम्मे के डेटाबेस की देखरेख करता है।"
+  },
+  "home.role.manager.i1": {
+    "message": "उपयोगकर्ता स्वीकृत करना, DB समूह प्रबंधित करना"
+  },
+  "home.role.manager.i2": {
+    "message": "SQL आँकड़े, लॉग और चल रहे SQL"
+  },
+  "home.role.manager.i3": {
+    "message": "DB तुलना, शब्दावली, बोर्ड, प्रश्नोत्तर"
+  },
+  "home.role.manager.i4": {
+    "message": "बैकअप, SQL टास्क, डेटा माइग्रेशन"
+  },
+  "home.role.admin.name": {
+    "message": "एडमिनिस्ट्रेटर"
+  },
+  "home.role.admin.summary": {
+    "message": "कनेक्शन और पूरे सिस्टम का प्रबंधन करता है।"
+  },
+  "home.role.admin.i1": {
+    "message": "डेटाबेस कनेक्शन और पूल"
+  },
+  "home.role.admin.i2": {
+    "message": "JDBC ड्राइवर"
+  },
+  "home.role.admin.i3": {
+    "message": "मैनेजर और उनके डेटाबेस"
+  },
+  "home.role.admin.i4": {
+    "message": "AI प्रोवाइडर और मॉडल, त्रुटि लॉग"
+  },
+  "home.start.title": {
+    "message": "कुछ ही मिनटों में शुरू"
+  },
+  "home.start.body": {
+    "message": "सर्वर शुरू कीजिए, ब्राउज़र में पता खोलिए और सेटअप स्क्रीन का पालन कीजिए: एडमिनिस्ट्रेटर खाता, साइट सेटिंग और वैकल्पिक उदाहरण डेटाबेस।"
+  },
+  "home.start.guide": {
+    "message": "इंस्टॉलेशन गाइड पढ़ें"
+  },
+  "home.start.tab.tomcat": {
+    "message": "Tomcat बंडल"
+  },
+  "home.closing.title": {
+    "message": "उदाहरण डेटाबेस के साथ VarSQL आज़माएँ"
+  },
+  "home.closing.lead": {
+    "message": "यह मुफ़्त और ओपन सोर्स है। इश्यू और पुल रिक्वेस्ट का स्वागत है।"
+  },
+  "home.closing.download": {
+    "message": "नवीनतम रिलीज़ डाउनलोड करें"
+  },
+  "home.closing.docs": {
+    "message": "दस्तावेज़ पढ़ें"
+  }
+}

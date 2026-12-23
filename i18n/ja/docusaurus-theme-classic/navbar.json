@@ -1,0 +1,23 @@
+{
+  "title": {
+    "message": "VarSQL"
+  },
+  "logo.alt": {
+    "message": "VarSQL"
+  },
+  "item.label.Docs": {
+    "message": "ドキュメント"
+  },
+  "item.label.Features": {
+    "message": "機能"
+  },
+  "item.label.Install": {
+    "message": "インストール"
+  },
+  "item.label.Download": {
+    "message": "ダウンロード"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub"
+  }
+}

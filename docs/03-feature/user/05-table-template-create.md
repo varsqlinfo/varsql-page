@@ -1,34 +1,70 @@
 ---
-sidebar_position: 4
+sidebar_position: 10
+description: "Generate SQL, MyBatis statements and Java beans from tables with VarSQL code templates."
 ---
 
-# Create Table Template Information
+# Code templates
 
-## Template Information Setup
+Register templates that turn table information into SQL, MyBatis statements, Java beans or any other code, and run them from the object right-click menu.
 
-1. Go to Tools -> Settings  
-   ![415a7ad21b1be0833eda6d50e2379504.png](./img/415a7ad21b1be0833eda6d50e2379504.png)
+## Creating a template
 
-2. Create a New Context Menu  
-   ![db09aea6529476f638a152315737e63e.png](./img/db09aea6529476f638a152315737e63e.png)
+1. Open **Tools → Settings → Code generation**.
+2. Add a menu (group) and name it.
+3. Add a sub-menu.
+   - Name
+   - Display mode: Insert into editor / Result window
+   - Template
+4. Preview the result with the example table. Errors are reported with line and column.
+5. Press **Apply**.
 
-   1. Enter the context name
-   2. Click Save
+Settings can be **exported / imported** as a JSON file and **reset to defaults**.
 
-3. Create Sub-Template  
-   ![a4ccede1eb4fa581be224e37490876a3.png](./img/a4ccede1eb4fa581be224e37490876a3.png)
+## Using a template
 
-   1. Click the Add Sub button
-   2. Enter the context name
-   3. Select the display method
-   4. Register the Handlebar (see help) template
-   5. Click the Apply button
+Right-click a table (or view) in the object list and choose your menu.
 
-4. Check Context Template  
-   ![73f0c27b5b5b3263924ef8f12a4e6fee.png](./img/73f0c27b5b5b3263924ef8f12a4e6fee.png)
+## Syntax
 
-   1. Click the Refresh button
-   2. Select the table and right-click
-   3. Select the newly added template
-   4. Select the sub-menu
-   5. Check the template
+Templates use JEXL syntax and run on the server.
+
+| Syntax | Meaning |
+| --- | --- |
+| `${expression}` | Prints a value |
+| `$$ statement` | A line starting with `$$` is script (`if` / `for` / `var`) and prints nothing |
+| `${h:function()}` | Helper function |
+
+Available values
+
+- `table`: `name`, `remarks`
+- `columns`: the list of columns. Each has `name`, `typeName`, `typeCode`, `constraints`, `comment`, `nullable` and more
+
+Helper functions: `camelCase`, `pascalCase`, `upperCase`, `lowerCase`, `capitalize`, `bind`, `quote`, `join`, `names`, `sep`, `addChar`, `isPk`, `pkColumns`, `pkExcludeColumns`, `excludeColumns`, `javaType`
+
+### Example: MyBatis insert
+
+```
+insert into ${table.name} (${h:join(h:names(columns), ', ')})
+values (${h:join(h:bind(h:camelCase(h:names(columns))), ', ')});
+```
+
+### Example: delete by primary key
+
+```
+$$ var pks = h:pkColumns(columns);
+delete from ${table.name}
+$$ for (var i = 0; i < size(pks); ++i) { var c = pks[i];
+${i == 0 ? 'where' : '  and'} ${c.name} = ${h:bind(c.name)}
+$$ }
+;
+```
+
+The full syntax is described under **Help** in the settings dialog.
+
+:::caution
+Handlebars templates from 1.x do not run in 2.0. Rewrite them in the new syntax or reset them to the defaults.
+:::
+
+## Convert text
+
+The same syntax is used for **Convert text** templates. Select text in the SQL editor and press **Convert text** on the toolbar: the selection is split by line break, tab, comma or space and passed to the template. Use it to turn a list of values into an IN list or a string array.

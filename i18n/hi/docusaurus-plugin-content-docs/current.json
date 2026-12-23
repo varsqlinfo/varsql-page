@@ -1,0 +1,23 @@
+{
+  "version.label": {
+    "message": "Next"
+  },
+  "sidebar.tutorialSidebar.category.Installation": {
+    "message": "इंस्टॉलेशन"
+  },
+  "sidebar.tutorialSidebar.category.Features": {
+    "message": "सुविधाएँ"
+  },
+  "sidebar.tutorialSidebar.category.User": {
+    "message": "उपयोगकर्ता"
+  },
+  "sidebar.tutorialSidebar.category.Manager": {
+    "message": "मैनेजर"
+  },
+  "sidebar.tutorialSidebar.category.Administrator": {
+    "message": "एडमिनिस्ट्रेटर"
+  },
+  "sidebar.tutorialSidebar.category.Troubleshooting": {
+    "message": "समस्या निवारण"
+  }
+}

@@ -1,15 +1,27 @@
 {
   "title": {
-    "message": "Varsql",
+    "message": "VarSQL",
     "description": "The title in the navbar"
   },
   "logo.alt": {
-    "message": "Varsql",
+    "message": "VarSQL",
     "description": "The alt text of navbar logo"
   },
-  "item.label.Tutorial": {
-    "message": "Tutorial",
-    "description": "Navbar item with label Tutorial"
+  "item.label.Docs": {
+    "message": "Docs",
+    "description": "Navbar item with label Docs"
+  },
+  "item.label.Features": {
+    "message": "Features",
+    "description": "Navbar item with label Features"
+  },
+  "item.label.Install": {
+    "message": "Install",
+    "description": "Navbar item with label Install"
+  },
+  "item.label.Download": {
+    "message": "Download",
+    "description": "Navbar item with label Download"
   },
   "item.label.GitHub": {
     "message": "GitHub",

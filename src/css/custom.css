@@ -1,52 +1,63 @@
 /**
- * Any CSS included here will be global. The classic template
- * bundles Infima by default. Infima is a CSS framework designed to
- * work well for content-centric websites.
+ * 전역 스타일. Infima 변수를 VarSQL 색으로 바꾼다.
  */
 
-/* You can override the default Infima variables here. */
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
+  --ifm-color-primary: #4654d8;
+  --ifm-color-primary-dark: #3644d2;
+  --ifm-color-primary-darker: #2e3ccb;
+  --ifm-color-primary-darkest: #2532a8;
+  --ifm-color-primary-light: #5c68dc;
+  --ifm-color-primary-lighter: #6772df;
+  --ifm-color-primary-lightest: #8992e6;
   --ifm-code-font-size: 95%;
+  --ifm-font-family-base:
+    system-ui, -apple-system, "Segoe UI", "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR",
+    Roboto, sans-serif;
+  --ifm-heading-font-weight: 700;
+  --ifm-button-border-radius: 8px;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+
+  /* 홈 화면 */
+  --home-muted: #55607a;
+  --home-border: #e2e5ee;
+  --home-alt: #f6f7fb;
+  --home-tint: #eceefb;
+  --home-glow: rgba(70, 84, 216, 0.16);
+  --home-shadow: rgba(23, 30, 80, 0.12);
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme="dark"] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
+  --ifm-color-primary: #8f9bff;
+  --ifm-color-primary-dark: #7384ff;
+  --ifm-color-primary-darker: #6578ff;
+  --ifm-color-primary-darkest: #3b53ff;
+  --ifm-color-primary-light: #abb2ff;
+  --ifm-color-primary-lighter: #b9bfff;
+  --ifm-color-primary-lightest: #e3e5ff;
+  --ifm-background-color: #111318;
+  --ifm-background-surface-color: #181b22;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+
+  --home-muted: #a4acc0;
+  --home-border: #2a2e3a;
+  --home-alt: #151820;
+  --home-tint: #23284a;
+  --home-glow: rgba(120, 134, 255, 0.2);
+  --home-shadow: rgba(0, 0, 0, 0.5);
 }
 
-.container {
-  z-index: 10;
-  position: relative;
+[data-theme="dark"] .button--primary {
+  color: #10132b;
 }
 
-header a.button {
-  margin: 0px 15px 10px 0px;
+.navbar__title {
+  font-weight: 700;
+  letter-spacing: -0.01em;
 }
 
-.movie-content {
-  width: 100%;
-  text-align: center;
-  padding: 15px;
-}
-
-.movie-content > iframe {
-  width: 100%;
-  max-width: 640px;
-  height: 360px;
-  border: 0px solid #000;
+/* 문서 안의 화면 그림 */
+.markdown img {
+  border: 1px solid var(--home-border);
+  border-radius: 8px;
 }

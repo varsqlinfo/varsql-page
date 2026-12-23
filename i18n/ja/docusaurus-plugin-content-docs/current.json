@@ -1,0 +1,23 @@
+{
+  "version.label": {
+    "message": "Next"
+  },
+  "sidebar.tutorialSidebar.category.Installation": {
+    "message": "インストール"
+  },
+  "sidebar.tutorialSidebar.category.Features": {
+    "message": "機能"
+  },
+  "sidebar.tutorialSidebar.category.User": {
+    "message": "ユーザー"
+  },
+  "sidebar.tutorialSidebar.category.Manager": {
+    "message": "マネージャー"
+  },
+  "sidebar.tutorialSidebar.category.Administrator": {
+    "message": "管理者"
+  },
+  "sidebar.tutorialSidebar.category.Troubleshooting": {
+    "message": "トラブルシューティング"
+  }
+}
