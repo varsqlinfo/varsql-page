@@ -1,0 +1,86 @@
+name: Deploy to gh-pages
+
+# master 에 커밋이 올라오면 package.json 의 version 을 gh-pages 에 배포된 version 과 비교하고,
+# 다를 때만 사이트를 빌드해서 gh-pages 브랜치에 배포한다.
+on:
+  push:
+    branches: [master]
+  # Actions 화면에서 직접 실행. force 를 켜면 버전이 같아도 배포한다
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 버전이 같아도 배포
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+# 배포가 겹치지 않게 한 번에 하나만 실행한다
+concurrency:
+  group: gh-pages-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 소스 내려받기
+        uses: actions/checkout@v4
+
+      - name: 버전 비교
+        id: version
+        env:
+          FORCE: ${{ inputs.force }}
+        run: |
+          current=$(node -p "require('./package.json').version")
+          deployed=""
+          # gh-pages 에 배포된 version.txt 를 읽는다. 브랜치나 파일이 없으면 빈 값이다
+          if git fetch --depth=1 origin gh-pages 2>/dev/null; then
+            deployed=$(git show FETCH_HEAD:version.txt 2>/dev/null | tr -d '[:space:]' || true)
+          fi
+          echo "package.json version: $current"
+          echo "배포된 version: ${deployed:-없음}"
+          echo "current=$current" >> "$GITHUB_OUTPUT"
+          if [ "$FORCE" = "true" ] || [ "$current" != "$deployed" ]; then
+            echo "deploy=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "deploy=false" >> "$GITHUB_OUTPUT"
+            echo "버전이 같아서 배포하지 않습니다." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Node 준비
+        if: steps.version.outputs.deploy == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: 의존성 설치
+        if: steps.version.outputs.deploy == 'true'
+        run: npm ci
+
+      - name: 사이트 빌드
+        if: steps.version.outputs.deploy == 'true'
+        run: npm run build
+
+      - name: 배포 버전 기록
+        if: steps.version.outputs.deploy == 'true'
+        run: echo "${{ steps.version.outputs.current }}" > build/version.txt
+
+      - name: gh-pages 배포
+        if: steps.version.outputs.deploy == 'true'
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./build
+          publish_branch: gh-pages
+          # 사용자 도메인 설정(CNAME)이 배포할 때 지워지지 않게 한다
+          cname: varsql.com
+          user_name: github-actions[bot]
+          user_email: github-actions[bot]@users.noreply.github.com
+          commit_message: Deploy website ${{ steps.version.outputs.current }} - based on ${{ github.sha }}
+
+      - name: 결과 요약
+        if: steps.version.outputs.deploy == 'true'
+        run: echo "버전 ${{ steps.version.outputs.current }} 을 gh-pages 에 배포했습니다." >> "$GITHUB_STEP_SUMMARY"
