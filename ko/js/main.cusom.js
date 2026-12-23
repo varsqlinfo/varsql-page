@@ -27,7 +27,7 @@
         "127.0.0.1" != location.hostname &&
         "localhost" != location.hostname
       ) {
-        const supportLanguage = ["ko", "zh", "ja"];
+        const supportLanguage = ["ko", "zh", "ja", "hi"];
         let userLang = localStorage.getItem(USER_LANG_KEY);
 
         if (!userLang) {
@@ -41,11 +41,16 @@
         }
 
         if (userLang != "en") {
+          // 다른 언어 주소(/ko, /zh ...)로 직접 들어온 경우는 그대로 둔다.
+          // 기본 언어(영어) 주소일 때만 같은 문서의 사용자 언어 주소로 보낸다(검색에서 들어온 문서를 잃지 않게)
+          const first = location.pathname.split("/")[1];
           if (
             supportLanguage.includes(userLang) &&
-            location.pathname.indexOf(`/${userLang}`) < 0
+            !supportLanguage.includes(first)
           ) {
-            location.href = `/${userLang}`;
+            location.replace(
+              `/${userLang}${location.pathname}${location.search}${location.hash}`,
+            );
           }
         }
       }

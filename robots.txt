@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://varsql.com/sitemap.xml
+Sitemap: https://varsql.com/ko/sitemap.xml
+Sitemap: https://varsql.com/zh/sitemap.xml
+Sitemap: https://varsql.com/ja/sitemap.xml
+Sitemap: https://varsql.com/hi/sitemap.xml
