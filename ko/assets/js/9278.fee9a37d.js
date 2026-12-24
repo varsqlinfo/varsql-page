@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkvarsql_page)?globalThis.webpackChunkvarsql_page:globalThis.webpackChunkvarsql_page=[]).push([[9278],{9278(a,s,l){l.r(s)}}]);
