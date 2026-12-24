@@ -21,7 +21,7 @@
     "message": "下载"
   },
   "home.hero.meta": {
-    "message": "开源 · Apache License 2.0 · 可在 Java 21、Tomcat 或 Docker 上运行"
+    "message": "开源 · Apache License 2.0 · 可在 Java 21 或 Docker 上运行"
   },
   "home.hero.shotAlt": {
     "message": "VarSQL SQL 工作区：对象列表、SQL 编辑器和结果表格"
@@ -221,8 +221,8 @@
   "home.start.guide": {
     "message": "阅读安装指南"
   },
-  "home.start.tab.tomcat": {
-    "message": "Tomcat 捆绑包"
+  "home.start.tab.package": {
+    "message": "可直接运行的发行包"
   },
   "home.closing.title": {
     "message": "用示例数据库试用 VarSQL"

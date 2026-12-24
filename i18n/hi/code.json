@@ -21,7 +21,7 @@
     "message": "डाउनलोड"
   },
   "home.hero.meta": {
-    "message": "ओपन सोर्स · Apache License 2.0 · Java 21, Tomcat या Docker पर चलता है"
+    "message": "ओपन सोर्स · Apache License 2.0 · Java 21 या Docker पर चलता है"
   },
   "home.hero.shotAlt": {
     "message": "VarSQL SQL वर्कस्पेस: ऑब्जेक्ट सूची, SQL एडिटर और परिणाम ग्रिड"
@@ -221,8 +221,8 @@
   "home.start.guide": {
     "message": "इंस्टॉलेशन गाइड पढ़ें"
   },
-  "home.start.tab.tomcat": {
-    "message": "Tomcat बंडल"
+  "home.start.tab.package": {
+    "message": "तैयार पैकेज"
   },
   "home.closing.title": {
     "message": "उदाहरण डेटाबेस के साथ VarSQL आज़माएँ"

@@ -21,7 +21,7 @@
     "message": "ダウンロード"
   },
   "home.hero.meta": {
-    "message": "オープンソース · Apache License 2.0 · Java 21、Tomcat または Docker で動作"
+    "message": "オープンソース · Apache License 2.0 · Java 21 または Docker で動作"
   },
   "home.hero.shotAlt": {
     "message": "VarSQL の SQL 作業画面：オブジェクト一覧、SQL エディタ、結果グリッド"
@@ -221,8 +221,8 @@
   "home.start.guide": {
     "message": "インストールガイドを読む"
   },
-  "home.start.tab.tomcat": {
-    "message": "Tomcat 同梱版"
+  "home.start.tab.package": {
+    "message": "実行パッケージ"
   },
   "home.closing.title": {
     "message": "サンプル DB で VarSQL を試す"

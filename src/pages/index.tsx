@@ -197,17 +197,18 @@ docker run -d --name=varsql-app -p 12312:8080 \\
 
 # http://localhost:12312/varsql/app/`;
 
-const TOMCAT_CODE = `# 1. Download varsql-<version>-tomcat.zip from Releases and unzip it
-# 2. Java 21 or later is required (JAVA_HOME)
-apache-tomcat/bin/startup.sh      # Windows: apache-tomcat\\bin\\startup.bat
+const PACKAGE_CODE = `# 1. Download varsql-<version>.zip from Releases and unzip it
+# 2. Java 21 or later is required (set VARSQL_JAVA_HOME in bin/env.sh or bin\\env.bat if needed)
+bin/start.sh      # Windows: bin\\start.bat
 
-# http://127.0.0.1:8080/varsql/`;
+# http://127.0.0.1:12345/varsql/
+bin/stop.sh       # Windows: bin\\stop.bat`;
 
 const WAR_CODE = `# Download varsql-<version>.war from Releases
 java -Dfile.encoding=UTF-8 -jar varsql-<version>.war \\
   --server.port=12345 --server.servlet.context-path=/varsql
 
-# http://localhost:12345/varsql/app/
+# http://localhost:12345/varsql/
 # Or copy it to the webapps folder of Tomcat 10.1+ as varsql.war`;
 
 function Hero(): ReactNode {
@@ -239,7 +240,7 @@ function Hero(): ReactNode {
           </Link>
         </div>
         <p className={styles.heroMeta}>
-          {t("home.hero.meta", "Open source · Apache License 2.0 · Runs on Java 21, Tomcat or Docker")}
+          {t("home.hero.meta", "Open source · Apache License 2.0 · Runs on Java 21 or Docker")}
         </p>
       </div>
       <div className={clsx("container", styles.heroShot)}>
@@ -383,8 +384,8 @@ function QuickStart(): ReactNode {
             <TabItem value="docker" label="Docker" default>
               <CodeBlock language="bash">{DOCKER_CODE}</CodeBlock>
             </TabItem>
-            <TabItem value="tomcat" label={t("home.start.tab.tomcat", "Tomcat bundle")}>
-              <CodeBlock language="bash">{TOMCAT_CODE}</CodeBlock>
+            <TabItem value="package" label={t("home.start.tab.package", "Ready-to-run package")}>
+              <CodeBlock language="bash">{PACKAGE_CODE}</CodeBlock>
             </TabItem>
             <TabItem value="war" label="WAR">
               <CodeBlock language="bash">{WAR_CODE}</CodeBlock>

@@ -1,0 +1,162 @@
+---
+sidebar_position: 2
+description: "VarSQL のインストール手順: パッケージを展開し、env.bat / env.sh に Java のパスを設定し、start.bat / start.sh で起動してインストール画面を開きます。"
+---
+
+# インストールと起動
+
+VarSQL は展開してすぐ実行できるパッケージで提供されます。Tomcat を別途インストールする必要はありません。Web サーバーは `varsql.war` の中に入っています。
+
+[Releases](https://github.com/varsqlinfo/varsql/releases/latest) には、リリースごとに 3 つのファイルがあります。
+
+| ファイル | 内容 |
+| --- | --- |
+| `varsql-<バージョン>.zip` | VarSQL と起動スクリプト。展開してすぐ実行します |
+| `varsql-<バージョン>.war` | WAR のみ。`java -jar` で動かすか、既存の Tomcat 10.1 以上に配置するとき |
+| `varsql-<バージョン>.sha256` | 上の 2 つのファイルのチェックサム |
+
+## 1. ダウンロードして展開
+
+`varsql-<バージョン>.zip` をダウンロードし、好きな場所に展開します。パスに空白を含まない場所をおすすめします。
+
+```
+varsql-<バージョン>/
+├─ app/
+│  └─ varsql.war            VarSQL 本体。JDBC ドライバーの jar もこのフォルダーに置きます
+├─ bin/
+│  ├─ env.bat, env.sh       設定: Java のパス、インストールパス、ポート、JVM オプション
+│  ├─ start.bat, start.sh   起動
+│  └─ stop.bat, stop.sh     停止
+├─ licenses/                同梱しているオープンソースのライセンス
+├─ README.txt
+├─ LICENSE.txt              Apache License 2.0
+└─ THIRD-PARTY-LICENSES.txt
+```
+
+インストールパスである `varsql-home` フォルダーは、最初に起動したときに `bin` の隣に作られます。
+
+## 2. 起動
+
+`bin` フォルダーの起動スクリプトを実行します。
+
+```bash
+# Windows
+bin\start.bat
+
+# Linux / macOS
+bin/start.sh
+```
+
+Java が見つかると、使用する Java、インストールパス、アドレスが表示されます。サーバーは 1 分ほどで準備ができます。
+
+```
+[VarSQL] java    : C:\Java\jdk-21\bin\java.exe (21.0.2)
+[VarSQL] home    : C:\varsql\varsql-<バージョン>\varsql-home
+[VarSQL] address : http://127.0.0.1:12345/varsql/
+```
+
+- **Windows**: そのウィンドウで VarSQL が動きます。ウィンドウは閉じずにそのままにします。`Ctrl+C` で終了すると VarSQL が停止します。
+- **Linux / macOS**: `bin/start.sh` はバックグラウンドで起動してすぐ戻ります。ターミナルで直接動かすには `bin/start.sh run` を使います(停止は `Ctrl+C`)。
+- Linux で `Permission denied` と表示されたら、一度だけ実行権限を付けます: `chmod +x bin/*.sh`
+
+## 3. Java が見つからないとき: Java のパスを設定 {#java-path}
+
+起動スクリプトは起動前に Java のバージョンを確認します。Java がないか 21 より古い場合は、次のようなメッセージを表示して止まります。
+
+```
+[VarSQL] Java was not found (PATH: java).
+[VarSQL] Install Java 21 or later, then open bin\env.bat and set its folder:
+[VarSQL]     set "VARSQL_JAVA_HOME=C:\path\to\jdk-21"
+```
+
+```
+[VarSQL] Java 21 or later is required, but this is Java 17.0.9 (PATH: java).
+```
+
+Java 21 以上をインストールし、設定ファイルをテキストエディターで開いて、Java をインストールしたフォルダーを書きます。`bin` フォルダーではなく JDK のフォルダーそのものを書きます。
+
+**Windows — `bin\env.bat`**
+
+```bat
+rem Java 21 or later is required.
+rem If the "java" on PATH is older (or missing), set the JDK/JRE folder here.
+set "VARSQL_JAVA_HOME=C:\Java\jdk-21"
+```
+
+**Linux / macOS — `bin/env.sh`**
+
+```bash
+# Java 21 or later is required.
+# If the "java" on PATH is older (or missing), set the JDK/JRE folder here.
+VARSQL_JAVA_HOME="/usr/lib/jvm/java-21-openjdk"
+```
+
+保存して起動スクリプトをもう一度実行します。Java は `VARSQL_JAVA_HOME` → 環境変数 `JAVA_HOME` → `PATH` の `java` の順に探します。システムの Java がすでに 21 以上なら、`VARSQL_JAVA_HOME` は空のままでかまいません。
+
+## 4. その他の設定
+
+ほかの設定も同じファイルにあります。起動する前に変更します。
+
+| 名前 | 既定値 | 説明 |
+| --- | --- | --- |
+| `VARSQL_JAVA_HOME` | 空 | Java 21 以上をインストールしたフォルダー |
+| `VARSQL_HOME` | 空 | インストールパス(設定、内部 DB、アップロードファイル、ログ)。空の場合はパッケージの `varsql-home` フォルダー |
+| `VARSQL_PORT` | `12345` | HTTP ポート。ほかのプログラムが使っている場合は変更します |
+| `VARSQL_JAVA_OPTS` | `-Xms512m -Xmx2g` | メモリなどの JVM オプション |
+
+```bat
+rem bin\env.bat
+set "VARSQL_HOME=D:\varsql-data"
+set "VARSQL_PORT=18080"
+```
+
+コンテキストパス(`/varsql`)は変更できません。
+
+## 5. ブラウザーで開く
+
+```
+http://127.0.0.1:12345/varsql/
+```
+
+`VARSQL_PORT` を変更した場合はそのポートを使います。最初は[インストール画面](./02-app-settings.md)が表示されます。
+
+## 6. 停止
+
+```bash
+# Windows
+bin\stop.bat
+
+# Linux / macOS
+bin/stop.sh
+```
+
+停止スクリプトは、VarSQL が内部 DB をディスクに書き込んでから終了するようにします。
+
+```
+[VarSQL] stopped.
+```
+
+:::caution
+タスクマネージャー、`taskkill /F`、`kill -9` で終了しないでください。強制終了すると内部 DB のファイルが壊れることがあります。
+:::
+
+## WAR のみ {#war-only}
+
+### java -jar で実行
+
+WAR ファイルはそのまま実行できます。
+
+```bash
+java -Dfile.encoding=UTF-8 -jar varsql-<バージョン>.war --server.port=12345 --server.servlet.context-path=/varsql
+```
+
+- アドレス: `http://localhost:12345/varsql/`
+- インストールパスの既定値はホームフォルダーの `.varsql` です。`-Dcom.varsql.resource.root=パス` で変更します。
+
+### 既存の Tomcat に配置
+
+Tomcat 10.1 以上の `webapps` フォルダーに `varsql.war` という名前で置き、Tomcat を起動します。Tomcat 9 以下では動作しません。
+
+## 次へ
+
+[初期設定](./02-app-settings.md)に進みます。

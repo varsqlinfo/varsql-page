@@ -1,45 +1,64 @@
 ---
 sidebar_position: 1
-description: "Fix VarSQL startup problems: JAVA_HOME, Java version, port conflicts and upgrading from 1.x."
+description: "Fix VarSQL startup problems: Java not found, Java version, port conflicts, logs and upgrading from 1.x."
 ---
 
 # Startup problems
 
-## JAVA_HOME / JRE_HOME error on startup
+## "Java was not found" or "Java 21 or later is required"
 
-If you see the following message when starting the Tomcat bundle with `apache-tomcat/bin/startup.bat` (Linux: `startup.sh`), Java could not be found.
+`bin\start.bat` (Linux: `bin/start.sh`) checks Java before starting and stops with one of these messages.
 
 ```
-Neither the JAVA_HOME nor the JRE_HOME environment variable is defined
+[VarSQL] Java was not found (PATH: java).
+[VarSQL] Java 21 or later is required, but this is Java 17.0.9 (PATH: java).
 ```
 
-### Windows
+Install Java 21 or later and write its folder in the settings file. Only VarSQL uses it, so the system Java stays as it is.
 
-Right-click This PC → Properties → Advanced system settings → Environment Variables → New
+```bat
+rem Windows: bin\env.bat
+set "VARSQL_JAVA_HOME=C:\Java\jdk-21"
+```
+
+```bash
+# Linux / macOS: bin/env.sh
+VARSQL_JAVA_HOME="/usr/lib/jvm/java-21-openjdk"
+```
+
+- Write the JDK folder itself, not its `bin` folder.
+- The text in parentheses in the message shows where the Java came from: `VARSQL_JAVA_HOME in bin\env.bat`, `JAVA_HOME` or `PATH`. If it says `VARSQL_JAVA_HOME`, the folder you wrote is wrong.
+
+### Using the JAVA_HOME environment variable instead
+
+When `VARSQL_JAVA_HOME` is empty, the `JAVA_HOME` environment variable is used. On Windows: right-click This PC → Properties → Advanced system settings → Environment Variables → New.
 
 - Variable name: `JAVA_HOME`
 - Variable value: the Java 21 install path, for example `C:\Java\jdk-21`
 
 ![Setting JAVA_HOME](./img/c7427437-5575-4a12-951e-28c9a5c7fda9.png)
 
-Open a new command prompt and start again.
-
-### Linux
-
-```bash
-export JAVA_HOME=/usr/lib/jvm/java-21-openjdk
-```
-
-### Use a different Java only for VarSQL
-
-Set `JAVA_HOME` in `apache-tomcat/bin/setenv.bat` (Linux: `setenv.sh`) and only VarSQL will use that Java.
+Open a new command prompt after setting it and start again.
 
 ## It starts but the page does not open
 
-- **Java version**: check that `java -version` reports 21 or later. 2.0 does not run on Java 17 or earlier.
-- **Port conflict**: if another program uses port 8080, change `Connector port` in `apache-tomcat/conf/server.xml`.
-- **Logs**: look for errors in the `apache-tomcat/logs` folder.
+- **Wait a minute**: startup takes about a minute. The address is printed when the script starts, but the page answers only after the server is ready.
+- **Address**: `http://127.0.0.1:12345/varsql/`. The port is `VARSQL_PORT` in `bin/env.bat` (`bin/env.sh`).
+- **Port conflict**: if another program uses the port, change `VARSQL_PORT` and start again.
+- **Logs**: look for errors in `varsql-home/logs`. On Linux, the console output of a background start is in `varsql-home/logs/console.log`.
+
+## "Permission denied" on Linux
+
+Make the scripts executable once.
+
+```bash
+chmod +x bin/*.sh
+```
+
+## It does not start after a forced stop
+
+Ending VarSQL with Task Manager, `taskkill /F` or `kill -9` can damage the internal database file. Always stop it with `bin\stop.bat` (Linux: `bin/stop.sh`), and restore `varsql-home` from a backup if the file is damaged.
 
 ## It does not start after upgrading from 1.x
 
-The embedded database file of 1.x cannot be opened by 2.0 directly. See [Upgrading](../02-Installation/05-upgrade.md#from-1x-to-20).
+The embedded database file of 1.x cannot be opened by 2.0 directly. See [Upgrading](../02-Installation/05-upgrade.md#from-1x).

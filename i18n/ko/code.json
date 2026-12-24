@@ -21,7 +21,7 @@
     "message": "다운로드"
   },
   "home.hero.meta": {
-    "message": "오픈소스 · Apache License 2.0 · Java 21, Tomcat 또는 Docker 로 실행"
+    "message": "오픈소스 · Apache License 2.0 · Java 21 또는 Docker 로 실행"
   },
   "home.hero.shotAlt": {
     "message": "VarSQL SQL 작업 화면: 객체 목록, SQL 편집기, 결과 그리드"
@@ -221,8 +221,8 @@
   "home.start.guide": {
     "message": "설치 안내 보기"
   },
-  "home.start.tab.tomcat": {
-    "message": "Tomcat 포함 배포판"
+  "home.start.tab.package": {
+    "message": "실행형 배포판"
   },
   "home.closing.title": {
     "message": "예제 DB 로 VarSQL 을 써 보세요"
