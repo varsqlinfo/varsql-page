@@ -8,6 +8,9 @@
   "link.title.More": {
     "message": "その他"
   },
+  "link.title.Social": {
+    "message": "ソーシャル"
+  },
   "link.item.label.Introduction": {
     "message": "はじめに"
   },
@@ -34,5 +37,8 @@
   },
   "link.item.label.Docker Hub": {
     "message": "Docker Hub"
+  },
+  "link.item.label.YouTube": {
+    "message": "YouTube"
   }
 }

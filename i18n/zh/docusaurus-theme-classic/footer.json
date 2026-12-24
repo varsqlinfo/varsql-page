@@ -8,6 +8,9 @@
   "link.title.More": {
     "message": "更多"
   },
+  "link.title.Social": {
+    "message": "社交"
+  },
   "link.item.label.Introduction": {
     "message": "简介"
   },
@@ -34,5 +37,8 @@
   },
   "link.item.label.Docker Hub": {
     "message": "Docker Hub"
+  },
+  "link.item.label.YouTube": {
+    "message": "YouTube"
   }
 }

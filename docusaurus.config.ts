@@ -26,7 +26,11 @@ const config: Config = {
   projectName: "varsql-page", // Usually your repo name.
 
   onBrokenLinks: "throw",
-  onBrokenMarkdownLinks: "warn",
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: "warn",
+    },
+  },
 
   plugins: [
     [
@@ -237,6 +241,15 @@ const config: Config = {
             {
               label: "Docker Hub",
               href: "https://hub.docker.com/r/varsql/app",
+            },
+          ],
+        },
+        {
+          title: "Social",
+          items: [
+            {
+              label: "YouTube",
+              href: "https://www.youtube.com/@darainfo",
             },
           ],
         },

@@ -8,6 +8,9 @@
   "link.title.More": {
     "message": "더 보기"
   },
+  "link.title.Social": {
+    "message": "소셜"
+  },
   "link.item.label.Introduction": {
     "message": "소개"
   },
@@ -34,5 +37,8 @@
   },
   "link.item.label.Docker Hub": {
     "message": "Docker Hub"
+  },
+  "link.item.label.YouTube": {
+    "message": "YouTube"
   }
 }
