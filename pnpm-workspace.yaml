@@ -1,2 +1,13 @@
 allowBuilds:
-  core-js: set this to true or false
+  core-js: false
+
+# 하위 의존성 가운데 취약점이 고쳐진 버전을 강제한다(package.json 의 overrides 와 같은 내용)
+overrides:
+  css-what: ^8.1.0
+  domutils: ^4.1.2
+  serialize-javascript: ^7.1.6
+  tinypool: ^2.2.0
+  uuid: ^11.1.1
+  websocket-driver: ^0.8.3
+  cheerio>parse5: ^8.1.1
+  parse5-htmlparser2-tree-adapter>parse5: ^8.1.1
