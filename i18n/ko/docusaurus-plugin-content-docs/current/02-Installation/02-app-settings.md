@@ -92,5 +92,5 @@ bin/start.sh
 ## 7. 로그인한 뒤
 
 - **DB 열기**: 로그인한 직후에는 열린 데이터베이스가 없습니다. 위쪽의 **데이터베이스 선택**에서 `testdb` 를 고릅니다. 작업 화면이 열리고 바로 SQL 을 실행할 수 있습니다.
-- **DB 와 사용자 추가**: 관리자가 [DB 와 매니저 관리](../03-feature/admin/01-database-and-manager.md)에서 DB 를 등록하고, 매니저가 [사용자 관리](../03-feature/manager/02-user-management.md)에서 사용자를 승인합니다.
-- **AI 기능**: [AI 설정](../03-feature/admin/02-ai-settings.md)에서 API Key 를 등록합니다.
+- **DB 와 사용자 추가**: 관리자가 [DB 와 매니저 관리](/03-feature/admin/01-database-and-manager.md)에서 DB 를 등록하고, 매니저가 [사용자 관리](/03-feature/manager/02-user-management.md)에서 사용자를 승인합니다.
+- **AI 기능**: [AI 설정](/03-feature/admin/02-ai-settings.md)에서 API Key 를 등록합니다.

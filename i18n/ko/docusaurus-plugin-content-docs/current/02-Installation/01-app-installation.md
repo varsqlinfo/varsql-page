@@ -118,7 +118,7 @@ set "VARSQL_PORT=18080"
 http://127.0.0.1:12345/varsql/
 ```
 
-`VARSQL_PORT` 를 바꿨다면 그 포트로 접속합니다. 처음에는 [설치 화면](./02-app-settings.md)이 나옵니다.
+`VARSQL_PORT` 를 바꿨다면 그 포트로 접속합니다. 처음에는 [설치 화면](/02-Installation/02-app-settings.md)이 나옵니다.
 
 ## 6. 종료
 
@@ -159,4 +159,4 @@ Tomcat 10.1 이상의 `webapps` 폴더에 `varsql.war` 라는 이름으로 넣�
 
 ## 다음
 
-[처음 설정](./02-app-settings.md)으로 이어집니다.
+[처음 설정](/02-Installation/02-app-settings.md)으로 이어집니다.

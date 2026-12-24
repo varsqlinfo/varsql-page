@@ -61,4 +61,4 @@ chmod +x bin/*.sh
 
 ## 1.x 에서 올린 뒤 시작되지 않을 때
 
-1.x 의 내장 DB 파일은 2.0 에서 바로 열리지 않습니다. [버전 올리기](../02-Installation/05-upgrade.md#from-1x)를 참고하세요.
+1.x 의 내장 DB 파일은 2.0 에서 바로 열리지 않습니다. [버전 올리기](/02-Installation/05-upgrade.md#from-1x)를 참고하세요.

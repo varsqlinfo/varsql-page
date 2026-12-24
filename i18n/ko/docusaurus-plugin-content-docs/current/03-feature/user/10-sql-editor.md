@@ -64,7 +64,7 @@ select * from TB_BOARD
 
 ## 객체에서 SQL 만들기
 
-객체 목록에서 테이블을 우클릭하면 데이터 보기, 이름 복사, SQL 만들기(select / insert / update / delete 등), [코드 템플릿](./05-table-template-create.md), 데이터 내보내기를 쓸 수 있습니다. 테이블을 두 번 누르면 데이터를 조회합니다.
+객체 목록에서 테이블을 우클릭하면 데이터 보기, 이름 복사, SQL 만들기(select / insert / update / delete 등), [코드 템플릿](/03-feature/user/05-table-template-create.md), 데이터 내보내기를 쓸 수 있습니다. 테이블을 두 번 누르면 데이터를 조회합니다.
 
 ## 테마와 설정
 

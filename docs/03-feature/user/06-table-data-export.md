@@ -14,4 +14,4 @@ Downloads the data of several tables at once as a zip file.
 
 Exported files stay under **Preferences → Exported files** for the retention period, so you can download them again.
 
-To download only a query result, use **Download** in the right-click menu of the result grid ([SQL editor](./10-sql-editor.md#working-with-results)).
+To download only a query result, use **Download** in the right-click menu of the result grid ([SQL editor](/03-feature/user/10-sql-editor.md#working-with-results)).

@@ -12,10 +12,10 @@ VarSQL 은 브라우저에서 쓰는 SQL 도구입니다. 개발자와 DBA 가 D
 ## 2.0 에서 달라진 점
 
 - 화면을 새로 만들었습니다(React). 밝은 테마와 어두운 테마를 지원합니다.
-- [AI SQL 도우미](./03-feature/user/11-ai-sql-assistant.md): 말로 SQL 을 만들고, 고치고, 오류를 수정합니다.
-- [ERD](./03-feature/user/12-erd.md): 스키마를 그림으로 보고, 수정 / 저장하고, 이력을 비교합니다.
-- [실행계획](./03-feature/user/13-execution-plan.md): 트리 / 표 / 원문으로 보고 테이블 전체 읽기를 표시합니다.
-- 서버는 Java 21, Spring Boot 3, Tomcat 10.1 기준입니다. [1.x 에서 올리는 방법](./02-Installation/05-upgrade.md)을 확인하세요.
+- [AI SQL 도우미](/03-feature/user/11-ai-sql-assistant.md): 말로 SQL 을 만들고, 고치고, 오류를 수정합니다.
+- [ERD](/03-feature/user/12-erd.md): 스키마를 그림으로 보고, 수정 / 저장하고, 이력을 비교합니다.
+- [실행계획](/03-feature/user/13-execution-plan.md): 트리 / 표 / 원문으로 보고 테이블 전체 읽기를 표시합니다.
+- 서버는 Java 21, Spring Boot 3, Tomcat 10.1 기준입니다. [1.x 에서 올리는 방법](/02-Installation/05-upgrade.md)을 확인하세요.
 
 ## 지원 데이터베이스
 
@@ -28,7 +28,7 @@ VarSQL 은 브라우저에서 쓰는 SQL 도구입니다. 개발자와 DBA 가 D
 - CUBRID
 - Tibero
 
-JDBC 드라이버는 관리자 화면에서 등록합니다. [DB 연결](./02-Installation/03-db-connection-setting.md)을 참고하세요.
+JDBC 드라이버는 관리자 화면에서 등록합니다. [DB 연결](/02-Installation/03-db-connection-setting.md)을 참고하세요.
 
 ## 지원 브라우저
 
@@ -43,7 +43,7 @@ JDBC 드라이버는 관리자 화면에서 등록합니다. [DB 연결](./02-In
 
 ## 다음 단계
 
-1. [준비](./02-Installation/00-app-preparation.md)
-2. [설치 및 시작](./02-Installation/01-app-installation.md) 또는 [Docker 로 실행](./02-Installation/04-docker.md)
-3. [처음 설정](./02-Installation/02-app-settings.md)
-4. [DB 연결](./02-Installation/03-db-connection-setting.md)
+1. [준비](/02-Installation/00-app-preparation.md)
+2. [설치 및 시작](/02-Installation/01-app-installation.md) 또는 [Docker 로 실행](/02-Installation/04-docker.md)
+3. [처음 설정](/02-Installation/02-app-settings.md)
+4. [DB 연결](/02-Installation/03-db-connection-setting.md)

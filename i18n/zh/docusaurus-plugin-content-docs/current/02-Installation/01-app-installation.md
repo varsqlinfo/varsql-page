@@ -118,7 +118,7 @@ set "VARSQL_PORT=18080"
 http://127.0.0.1:12345/varsql/
 ```
 
-如果修改了 `VARSQL_PORT`，请使用该端口。第一次打开时会显示[安装页面](./02-app-settings.md)。
+如果修改了 `VARSQL_PORT`，请使用该端口。第一次打开时会显示[安装页面](/02-Installation/02-app-settings.md)。
 
 ## 6. 停止
 
@@ -159,4 +159,4 @@ java -Dfile.encoding=UTF-8 -jar varsql-<版本>.war --server.port=12345 --server
 
 ## 下一步
 
-继续阅读[首次设置](./02-app-settings.md)。
+继续阅读[首次设置](/02-Installation/02-app-settings.md)。

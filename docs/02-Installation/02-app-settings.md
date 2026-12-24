@@ -92,5 +92,5 @@ Wait about a minute, then press **Check restart** on the setup screen, or open `
 ## 7. After logging in
 
 - **Open a database**: right after logging in, no database is open. Choose `testdb` in **Select database** at the top. The workspace opens and you can run SQL right away.
-- **More databases and users**: an administrator registers databases in [Database and managers](../03-feature/admin/01-database-and-manager.md), and a manager approves users in [User management](../03-feature/manager/02-user-management.md).
-- **AI features**: register an API key in [AI settings](../03-feature/admin/02-ai-settings.md).
+- **More databases and users**: an administrator registers databases in [Database and managers](/03-feature/admin/01-database-and-manager.md), and a manager approves users in [User management](/03-feature/manager/02-user-management.md).
+- **AI features**: register an API key in [AI settings](/03-feature/admin/02-ai-settings.md).

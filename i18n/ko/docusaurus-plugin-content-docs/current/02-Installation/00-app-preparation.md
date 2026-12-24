@@ -15,15 +15,15 @@ VarSQL 2.0 은 Java 21 이상에서 실행됩니다. Docker 로 실행하면 Jav
 java -version
 ```
 
-시스템의 Java 를 바꾸지 않아도 됩니다. `PATH` 의 `java` 가 낮은 버전이면 `bin/env.bat`(Linux: `bin/env.sh`)에 Java 21 이 설치된 폴더를 적으면 VarSQL 만 그 Java 를 씁니다. [설치 및 시작](./01-app-installation.md#java-path)을 참고하세요.
+시스템의 Java 를 바꾸지 않아도 됩니다. `PATH` 의 `java` 가 낮은 버전이면 `bin/env.bat`(Linux: `bin/env.sh`)에 Java 21 이 설치된 폴더를 적으면 VarSQL 만 그 Java 를 씁니다. [설치 및 시작](/02-Installation/01-app-installation.md#java-path)을 참고하세요.
 
 ## 실행 방식 고르기
 
 | 방식 | 필요한 것 | 안내 |
 | --- | --- | --- |
-| 실행형 배포판(권장) | Java 21 | [설치 및 시작](./01-app-installation.md) |
-| war 만 사용 | Java 21, (선택) Tomcat 10.1 이상 | [설치 및 시작](./01-app-installation.md#war-only) |
-| Docker | Docker | [Docker 로 실행](./04-docker.md) |
+| 실행형 배포판(권장) | Java 21 | [설치 및 시작](/02-Installation/01-app-installation.md) |
+| war 만 사용 | Java 21, (선택) Tomcat 10.1 이상 | [설치 및 시작](/02-Installation/01-app-installation.md#war-only) |
+| Docker | Docker | [Docker 로 실행](/02-Installation/04-docker.md) |
 
 실행형 배포판은 Tomcat 이 필요 없습니다. 웹 서버가 `varsql.war` 안에 들어 있습니다.
 

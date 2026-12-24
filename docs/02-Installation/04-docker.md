@@ -13,7 +13,7 @@ docker pull varsql/app:latest
 docker run -d --name=varsql-app -p 12312:8080 -v varsql-data:/usr/local/tomcat/resources varsql/app
 ```
 
-Address: `http://localhost:12312/varsql/app/` — the first time, you will see the [setup screen](./02-app-settings.md).
+Address: `http://localhost:12312/varsql/app/` — the first time, you will see the [setup screen](/02-Installation/02-app-settings.md).
 
 ## Data
 

@@ -64,7 +64,7 @@ Enter values in **Parameters** at the right of the toolbar. If a name has no val
 
 ## Generating SQL from objects
 
-Right-click a table in the object list to view its data, copy its name, generate SQL (select / insert / update / delete and more), run a [code template](./05-table-template-create.md) or export data. Double-click a table to query it.
+Right-click a table in the object list to view its data, copy its name, generate SQL (select / insert / update / delete and more), run a [code template](/03-feature/user/05-table-template-create.md) or export data. Double-click a table to query it.
 
 ## Theme and settings
 

@@ -61,4 +61,4 @@ Ending VarSQL with Task Manager, `taskkill /F` or `kill -9` can damage the inter
 
 ## It does not start after upgrading from 1.x
 
-The embedded database file of 1.x cannot be opened by 2.0 directly. See [Upgrading](../02-Installation/05-upgrade.md#from-1x).
+The embedded database file of 1.x cannot be opened by 2.0 directly. See [Upgrading](/02-Installation/05-upgrade.md#from-1x).

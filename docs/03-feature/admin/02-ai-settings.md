@@ -5,7 +5,7 @@ description: "Set up AI providers and models (Claude, ChatGPT, Gemini and more) 
 
 # AI settings
 
-Register the AI providers and models used by the [AI SQL assistant](../user/11-ai-sql-assistant.md), under **AI settings** in the Admin screen.
+Register the AI providers and models used by the [AI SQL assistant](/03-feature/user/11-ai-sql-assistant.md), under **AI settings** in the Admin screen.
 
 ![AI provider management](/img/screens/ai-providers.png)
 

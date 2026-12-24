@@ -118,7 +118,7 @@ set "VARSQL_PORT=18080"
 http://127.0.0.1:12345/varsql/
 ```
 
-अगर आपने `VARSQL_PORT` बदला है, तो वही पोर्ट इस्तेमाल करें। पहली बार [सेटअप स्क्रीन](./02-app-settings.md) दिखाई देती है।
+अगर आपने `VARSQL_PORT` बदला है, तो वही पोर्ट इस्तेमाल करें। पहली बार [सेटअप स्क्रीन](/02-Installation/02-app-settings.md) दिखाई देती है।
 
 ## 6. बंद करें
 
@@ -159,4 +159,4 @@ java -Dfile.encoding=UTF-8 -jar varsql-<version>.war --server.port=12345 --serve
 
 ## आगे
 
-[पहली बार का सेटअप](./02-app-settings.md) पर जाएँ।
+[पहली बार का सेटअप](/02-Installation/02-app-settings.md) पर जाएँ।

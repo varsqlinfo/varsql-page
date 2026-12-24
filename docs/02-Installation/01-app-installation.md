@@ -118,7 +118,7 @@ The context path (`/varsql`) cannot be changed.
 http://127.0.0.1:12345/varsql/
 ```
 
-If you changed `VARSQL_PORT`, use that port. The first time, the [setup screen](./02-app-settings.md) appears.
+If you changed `VARSQL_PORT`, use that port. The first time, the [setup screen](/02-Installation/02-app-settings.md) appears.
 
 ## 6. Stop
 
@@ -159,4 +159,4 @@ Copy the file into the `webapps` folder of Tomcat 10.1 or later as `varsql.war` 
 
 ## Next
 
-Continue with [First-time setup](./02-app-settings.md).
+Continue with [First-time setup](/02-Installation/02-app-settings.md).

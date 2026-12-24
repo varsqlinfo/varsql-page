@@ -9,7 +9,7 @@ description: "VarSQL 에서 DB 접속 정보, 커넥션 풀, JDBC 드라이버, 
 
 ## Database 관리
 
-DB 접속 정보를 등록하고 고칩니다. 등록 방법은 [DB 연결](../../02-Installation/03-db-connection-setting.md)을 참고하세요.
+DB 접속 정보를 등록하고 고칩니다. 등록 방법은 [DB 연결](/02-Installation/03-db-connection-setting.md)을 참고하세요.
 
 ![Database 관리](/img/screens/databases.png)
 

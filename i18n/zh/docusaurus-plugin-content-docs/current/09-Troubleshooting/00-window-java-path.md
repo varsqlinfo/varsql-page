@@ -59,4 +59,4 @@ chmod +x bin/*.sh
 
 ## 从 1.x 升级后无法启动
 
-1.x 的内置数据库文件无法直接在 2.0 中打开。请参阅[升级](../02-Installation/05-upgrade.md#from-1x)。
+1.x 的内置数据库文件无法直接在 2.0 中打开。请参阅[升级](/02-Installation/05-upgrade.md#from-1x)。

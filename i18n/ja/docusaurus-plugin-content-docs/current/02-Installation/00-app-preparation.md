@@ -15,14 +15,14 @@ VarSQL 2.0 は Java 21 以上で動作します。Docker で動かす場合は J
 java -version
 ```
 
-システムの Java を変更する必要はありません。`PATH` の `java` が古い場合は、`bin/env.bat`(Linux: `bin/env.sh`)に Java 21 をインストールしたフォルダーを書けば、VarSQL だけがその Java を使います。[インストールと起動](./01-app-installation.md#java-path)を参照してください。
+システムの Java を変更する必要はありません。`PATH` の `java` が古い場合は、`bin/env.bat`(Linux: `bin/env.sh`)に Java 21 をインストールしたフォルダーを書けば、VarSQL だけがその Java を使います。[インストールと起動](/02-Installation/01-app-installation.md#java-path)を参照してください。
 
 ## 実行方法を選ぶ
 
 | 方法 | 必要なもの | 案内 |
 | --- | --- | --- |
-| 実行パッケージ(推奨) | Java 21 | [インストールと起動](./01-app-installation.md) |
-| WAR のみ | Java 21、(任意) Tomcat 10.1 以上 | [インストールと起動](./01-app-installation.md#war-only) |
+| 実行パッケージ(推奨) | Java 21 | [インストールと起動](/02-Installation/01-app-installation.md) |
+| WAR のみ | Java 21、(任意) Tomcat 10.1 以上 | [インストールと起動](/02-Installation/01-app-installation.md#war-only) |
 | Docker | Docker | [Docker で実行](/docs/Installation/docker) |
 
 実行パッケージに Tomcat は必要ありません。Web サーバーは `varsql.war` の中に入っています。

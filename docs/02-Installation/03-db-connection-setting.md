@@ -34,4 +34,4 @@ Check with **Test connection**, then **Save**. From the list you can reset or cl
 2. In the Manager screen, approve them in **Users**.
 3. In the Manager screen, create a group in **DB groups** and add databases and users to it.
 
-To assign a manager to each database, use **Manager permissions** and **Databases & managers** in the Admin screen. See [Users and DB groups](../03-feature/manager/02-user-management.md) for details.
+To assign a manager to each database, use **Manager permissions** and **Databases & managers** in the Admin screen. See [Users and DB groups](/03-feature/manager/02-user-management.md) for details.

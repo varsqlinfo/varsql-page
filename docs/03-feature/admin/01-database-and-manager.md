@@ -9,7 +9,7 @@ The Admin screen manages database connections and the system.
 
 ## Databases
 
-Register and edit database connections. See [Database connection](../../02-Installation/03-db-connection-setting.md) for how to register one.
+Register and edit database connections. See [Database connection](/02-Installation/03-db-connection-setting.md) for how to register one.
 
 ![Databases](/img/screens/databases.png)
 

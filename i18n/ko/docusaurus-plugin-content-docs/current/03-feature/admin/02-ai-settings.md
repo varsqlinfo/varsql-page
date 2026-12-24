@@ -5,7 +5,7 @@ description: "VarSQL AI SQL 도우미에 쓸 AI Provider 와 모델(Claude, Chat
 
 # AI 설정
 
-[AI SQL 도우미](../user/11-ai-sql-assistant.md)가 쓸 AI Provider 와 모델을 등록합니다. 관리자 화면의 **AI 설정** 에서 합니다.
+[AI SQL 도우미](/03-feature/user/11-ai-sql-assistant.md)가 쓸 AI Provider 와 모델을 등록합니다. 관리자 화면의 **AI 설정** 에서 합니다.
 
 ![AI Provider 관리](/img/screens/ai-providers.png)
 

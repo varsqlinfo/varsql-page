@@ -8,7 +8,7 @@ description: "Write, modify and fix SQL in plain words with the VarSQL AI SQL as
 Describe what you need in plain words and AI writes the SQL. Press the **AI** button on the SQL editor toolbar to open the panel at the right of the editor.
 
 :::info
-An administrator must register a provider API key and a model in [AI settings](../admin/02-ai-settings.md) first. When no model is available, the panel only shows a notice.
+An administrator must register a provider API key and a model in [AI settings](/03-feature/admin/02-ai-settings.md) first. When no model is available, the panel only shows a notice.
 :::
 
 ## Asking

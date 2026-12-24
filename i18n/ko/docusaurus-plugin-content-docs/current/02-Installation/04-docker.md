@@ -13,7 +13,7 @@ docker pull varsql/app:latest
 docker run -d --name=varsql-app -p 12312:8080 -v varsql-data:/usr/local/tomcat/resources varsql/app
 ```
 
-접속: `http://localhost:12312/varsql/app/` — 처음에는 [설치 화면](./02-app-settings.md)이 나옵니다.
+접속: `http://localhost:12312/varsql/app/` — 처음에는 [설치 화면](/02-Installation/02-app-settings.md)이 나옵니다.
 
 ## 데이터
 

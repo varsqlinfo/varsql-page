@@ -17,7 +17,7 @@ description: "VarSQL 버전 올리기: 배포판 파일 교체, Docker, 1.x 에�
 
 ## Docker
 
-[Docker 로 실행](./04-docker.md#새-버전으로-바꾸기)의 순서대로 이미지를 새로 받고 같은 볼륨으로 컨테이너를 다시 만듭니다.
+[Docker 로 실행](/02-Installation/04-docker.md#새-버전으로-바꾸기)의 순서대로 이미지를 새로 받고 같은 볼륨으로 컨테이너를 다시 만듭니다.
 
 ## 1.x 에서 2.0 으로 {#from-1x}
 
@@ -33,4 +33,4 @@ description: "VarSQL 버전 올리기: 배포판 파일 교체, Docker, 1.x 에�
 내장 메타 DB(H2)의 버전이 올라가서 1.x 에서 만든 `varsql.mv.db` 는 2.0 에서 바로 열리지 않습니다. 올리기 전에 설치 경로를 백업하고, 저장소 문서 [`docs/08-BOOT3-MIGRATION-LOG.md`](https://github.com/varsqlinfo/varsql/blob/master/docs/08-BOOT3-MIGRATION-LOG.md) 의 H2 이전 절차를 따르세요.
 :::
 
-코드 템플릿 문법도 바뀌었습니다. 1.x 의 handlebars 템플릿은 2.0 에서 실행되지 않으므로 [코드 템플릿](../03-feature/user/05-table-template-create.md)을 참고해 새 문법으로 옮기거나 기본값으로 되돌립니다.
+코드 템플릿 문법도 바뀌었습니다. 1.x 의 handlebars 템플릿은 2.0 에서 실행되지 않으므로 [코드 템플릿](/03-feature/user/05-table-template-create.md)을 참고해 새 문법으로 옮기거나 기본값으로 되돌립니다.

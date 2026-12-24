@@ -8,7 +8,7 @@ description: "VarSQL AI SQL 도우미로 말로 SQL 을 만들고, 고치고, �
 원하는 내용을 말로 적으면 AI 가 SQL 을 만들어 줍니다. SQL 편집기 도구 모음의 **AI** 버튼으로 편집기 오른쪽에 패널을 엽니다.
 
 :::info
-관리자가 [AI 설정](../admin/02-ai-settings.md)에서 Provider 의 API Key 와 모델을 등록해야 쓸 수 있습니다. 쓸 수 있는 모델이 없으면 안내만 보입니다.
+관리자가 [AI 설정](/03-feature/admin/02-ai-settings.md)에서 Provider 의 API Key 와 모델을 등록해야 쓸 수 있습니다. 쓸 수 있는 모델이 없으면 안내만 보입니다.
 :::
 
 ## 요청하기

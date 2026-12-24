@@ -15,15 +15,15 @@ Check the version:
 java -version
 ```
 
-You do not have to change the system Java. If the `java` on your `PATH` is older, write the folder of a Java 21 installation in `bin/env.bat` (Linux: `bin/env.sh`) and only VarSQL uses it. See [Install and start](./01-app-installation.md#java-path).
+You do not have to change the system Java. If the `java` on your `PATH` is older, write the folder of a Java 21 installation in `bin/env.bat` (Linux: `bin/env.sh`) and only VarSQL uses it. See [Install and start](/02-Installation/01-app-installation.md#java-path).
 
 ## Choose how to run it
 
 | Method | You need | Guide |
 | --- | --- | --- |
-| Ready-to-run package (recommended) | Java 21 | [Install and start](./01-app-installation.md) |
-| WAR only | Java 21, optionally Tomcat 10.1 or later | [Install and start](./01-app-installation.md#war-only) |
-| Docker | Docker | [Run with Docker](./04-docker.md) |
+| Ready-to-run package (recommended) | Java 21 | [Install and start](/02-Installation/01-app-installation.md) |
+| WAR only | Java 21, optionally Tomcat 10.1 or later | [Install and start](/02-Installation/01-app-installation.md#war-only) |
+| Docker | Docker | [Run with Docker](/02-Installation/04-docker.md) |
 
 The ready-to-run package does not need Tomcat. The web server is inside `varsql.war`.
 

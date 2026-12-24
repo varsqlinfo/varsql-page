@@ -15,14 +15,14 @@ VarSQL 2.0 Java 21 या उससे नए संस्करण पर च�
 java -version
 ```
 
-सिस्टम का Java बदलना ज़रूरी नहीं है। अगर `PATH` का `java` पुराना है, तो `bin/env.bat` (Linux: `bin/env.sh`) में Java 21 का फ़ोल्डर लिख दें; तब केवल VarSQL उस Java का उपयोग करेगा। देखें [इंस्टॉल और शुरू करना](./01-app-installation.md#java-path)।
+सिस्टम का Java बदलना ज़रूरी नहीं है। अगर `PATH` का `java` पुराना है, तो `bin/env.bat` (Linux: `bin/env.sh`) में Java 21 का फ़ोल्डर लिख दें; तब केवल VarSQL उस Java का उपयोग करेगा। देखें [इंस्टॉल और शुरू करना](/02-Installation/01-app-installation.md#java-path)।
 
 ## चलाने का तरीका चुनें
 
 | तरीका | क्या चाहिए | मार्गदर्शिका |
 | --- | --- | --- |
-| तैयार पैकेज (अनुशंसित) | Java 21 | [इंस्टॉल और शुरू करना](./01-app-installation.md) |
-| केवल WAR | Java 21, वैकल्पिक रूप से Tomcat 10.1 या उससे नया | [इंस्टॉल और शुरू करना](./01-app-installation.md#war-only) |
+| तैयार पैकेज (अनुशंसित) | Java 21 | [इंस्टॉल और शुरू करना](/02-Installation/01-app-installation.md) |
+| केवल WAR | Java 21, वैकल्पिक रूप से Tomcat 10.1 या उससे नया | [इंस्टॉल और शुरू करना](/02-Installation/01-app-installation.md#war-only) |
 | Docker | Docker | [Docker के साथ चलाना](/docs/Installation/docker) |
 
 तैयार पैकेज को Tomcat की ज़रूरत नहीं है। वेब सर्वर `varsql.war` के अंदर ही है।
