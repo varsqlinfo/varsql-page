@@ -1,6 +1,6 @@
 ---
 sidebar_position: 4
-description: "VarSQL 에서 H2, MySQL, MariaDB, PostgreSQL, Oracle, Tibero, SQL Server, CUBRID 의 SQL 실행계획 보기."
+description: "VarSQL 에서 H2, MySQL, MariaDB, PostgreSQL, Oracle, Tibero, SQL Server, Sybase, CUBRID 의 SQL 실행계획 보기."
 ---
 
 # 실행계획
@@ -25,9 +25,10 @@ SQL 도구 모음의 **실행계획** 버튼이나 편집기 우클릭 메뉴로
 | PostgreSQL | `EXPLAIN (FORMAT JSON[, ANALYZE])` |
 | Oracle, Tibero | `EXPLAIN PLAN` + `PLAN_TABLE` |
 | SQL Server | `SET SHOWPLAN_ALL ON` |
+| Sybase ASE | `SET SHOWPLAN ON` + `SET NOEXEC ON` |
 | CUBRID | 드라이버의 query plan |
 
-지원하지 않는 DB 에서는 버튼과 탭이 보이지 않습니다.
+지원하지 않는 DB(DB2, Derby, HSQLDB, SQLite, Firebird, ClickHouse, Altibase, 기타)에서는 버튼과 탭이 보이지 않습니다. [지원 DB](/01-supported-databases.md) 참고.
 
 ## 안전 장치
 

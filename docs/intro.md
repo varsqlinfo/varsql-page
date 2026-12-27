@@ -27,6 +27,16 @@ VarSQL is a SQL tool you use in a browser. Developers and DBAs can work with dat
 - PostgreSQL
 - CUBRID
 - Tibero
+- DB2
+- Sybase ASE
+- Derby
+- HSQLDB
+- SQLite
+- Firebird
+- ClickHouse
+- Altibase
+
+Object types, execution plans and other features differ by database. See [Supported databases](/01-supported-databases.md).
 
 JDBC drivers are registered in the administrator screen. See [Database connection](/02-Installation/03-db-connection-setting.md).
 

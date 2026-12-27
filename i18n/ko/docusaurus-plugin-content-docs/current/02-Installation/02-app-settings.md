@@ -37,7 +37,7 @@ description: "VarSQL 설치 화면을 순서대로: 화면 언어, 관리자 계
 
 ### 메타 DB 를 H2 가 아닌 DB 로
 
-VarSQL 자체 데이터를 MySQL, MariaDB, Oracle, SQL Server, PostgreSQL, CUBRID, Tibero 에 둘 수 있습니다. 빈 DB(스키마)와 테이블·시퀀스를 만들 수 있는 계정을 미리 준비합니다.
+VarSQL 자체 데이터를 MySQL, MariaDB, Oracle, SQL Server, PostgreSQL, CUBRID 에 둘 수 있습니다. 빈 DB(스키마)와 테이블·시퀀스를 만들 수 있는 계정을 미리 준비합니다.
 
 1. **메타 DB 유형**에서 DB 를 고릅니다. **(드라이버 없음)** 이 붙은 유형은 서버에 그 JDBC 드라이버가 아직 없다는 뜻입니다.
 2. 드라이버 jar 파일을 고르고 **드라이버 올리기**를 누릅니다. 서버를 다시 시작하지 않고 이어서 설치할 수 있습니다. 파일은 `varsql-home/jdbcDriver/meta` 에 저장됩니다.
@@ -55,7 +55,6 @@ VarSQL 자체 데이터를 MySQL, MariaDB, Oracle, SQL Server, PostgreSQL, CUBRI
 | SQL Server | `jdbc:sqlserver://localhost:1433;databaseName=varsql;encrypt=false` |
 | PostgreSQL | `jdbc:postgresql://localhost:5432/varsql` |
 | CUBRID | `jdbc:cubrid:localhost:33000:varsql:::?charset=UTF-8` |
-| Tibero | `jdbc:tibero:thin:@localhost:8629:tibero` |
 
 :::caution
 H2 가 아닌 메타 DB 는 아직 실제 서버에서 충분히 검증되지 않았습니다. 운영에 쓰기 전에 시험 설치로 먼저 확인하세요.

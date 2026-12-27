@@ -37,7 +37,7 @@ description: "VarSQL 安装页面的步骤：界面语言、管理员账户、�
 
 ### 使用 H2 以外的元数据库
 
-VarSQL 自身的数据可以保存在 MySQL、MariaDB、Oracle、SQL Server、PostgreSQL、CUBRID 或 Tibero 中。请事先准备一个空数据库（schema）和一个可以创建表和序列的账号。
+VarSQL 自身的数据可以保存在 MySQL、MariaDB、Oracle、SQL Server、PostgreSQL 或 CUBRID 中。请事先准备一个空数据库（schema）和一个可以创建表和序列的账号。
 
 1. 在**元数据库类型**中选择数据库。带有 **(无驱动)** 的类型表示服务器上还没有它的 JDBC 驱动。
 2. 选择驱动 jar 文件并点击**上传驱动**。无需重启服务器即可继续安装。文件保存在 `varsql-home/jdbcDriver/meta` 中。
@@ -55,7 +55,6 @@ VarSQL 自身的数据可以保存在 MySQL、MariaDB、Oracle、SQL Server、Po
 | SQL Server | `jdbc:sqlserver://localhost:1433;databaseName=varsql;encrypt=false` |
 | PostgreSQL | `jdbc:postgresql://localhost:5432/varsql` |
 | CUBRID | `jdbc:cubrid:localhost:33000:varsql:::?charset=UTF-8` |
-| Tibero | `jdbc:tibero:thin:@localhost:8629:tibero` |
 
 :::caution
 H2 以外的元数据库尚未在实际服务器上充分验证。用于生产环境之前，请先进行测试安装。

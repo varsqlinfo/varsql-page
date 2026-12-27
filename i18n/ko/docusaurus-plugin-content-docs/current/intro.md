@@ -27,6 +27,16 @@ VarSQL 은 브라우저에서 쓰는 SQL 도구입니다. 개발자와 DBA 가 D
 - PostgreSQL
 - CUBRID
 - Tibero
+- DB2
+- Sybase ASE
+- Derby
+- HSQLDB
+- SQLite
+- Firebird
+- ClickHouse
+- Altibase
+
+객체 종류, 실행계획 등 쓸 수 있는 기능은 DB 마다 다릅니다. [지원 DB](/01-supported-databases.md) 참고.
 
 JDBC 드라이버는 관리자 화면에서 등록합니다. [DB 연결](/02-Installation/03-db-connection-setting.md)을 참고하세요.
 

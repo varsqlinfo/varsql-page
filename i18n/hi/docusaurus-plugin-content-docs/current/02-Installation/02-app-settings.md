@@ -41,7 +41,7 @@ description: "VarSQL सेटअप स्क्रीन चरण-दर-च�
 
 ### H2 के अलावा कोई मेटा DB इस्तेमाल करना
 
-VarSQL का अपना डेटा MySQL, MariaDB, Oracle, SQL Server, PostgreSQL, CUBRID या Tibero में रखा जा सकता है। पहले एक खाली डेटाबेस (स्कीमा) और ऐसा खाता तैयार करें जो टेबल और सीक्वेंस बना सके।
+VarSQL का अपना डेटा MySQL, MariaDB, Oracle, SQL Server, PostgreSQL या CUBRID में रखा जा सकता है। पहले एक खाली डेटाबेस (स्कीमा) और ऐसा खाता तैयार करें जो टेबल और सीक्वेंस बना सके।
 
 1. **Meta DB type** में डेटाबेस चुनें। जिस प्रकार के साथ **(no driver)** लिखा है, उसका JDBC ड्राइवर सर्वर पर अभी नहीं है।
 2. ड्राइवर की jar फ़ाइल चुनें और **Upload driver** दबाएँ। सर्वर को रीस्टार्ट किए बिना आगे बढ़ सकते हैं। फ़ाइल `varsql-home/jdbcDriver/meta` में सेव होती है।
@@ -59,7 +59,6 @@ VarSQL का अपना डेटा MySQL, MariaDB, Oracle, SQL Server, Post
 | SQL Server | `jdbc:sqlserver://localhost:1433;databaseName=varsql;encrypt=false` |
 | PostgreSQL | `jdbc:postgresql://localhost:5432/varsql` |
 | CUBRID | `jdbc:cubrid:localhost:33000:varsql:::?charset=UTF-8` |
-| Tibero | `jdbc:tibero:thin:@localhost:8629:tibero` |
 
 :::caution
 H2 के अलावा दूसरे मेटा डेटाबेस अभी असली सर्वरों पर पूरी तरह जाँचे नहीं गए हैं। प्रोडक्शन में इस्तेमाल करने से पहले टेस्ट इंस्टॉलेशन करके देखें।

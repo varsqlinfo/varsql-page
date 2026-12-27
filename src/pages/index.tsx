@@ -189,7 +189,10 @@ const ROLES: Role[] = [
   },
 ];
 
-const DATABASES = ["H2", "MySQL", "MariaDB", "Oracle", "SQL Server", "PostgreSQL", "CUBRID", "Tibero"];
+const DATABASES = [
+  "H2", "MySQL", "MariaDB", "Oracle", "SQL Server", "PostgreSQL", "CUBRID", "Tibero",
+  "DB2", "Sybase", "Derby", "HSQLDB", "SQLite", "Firebird", "ClickHouse", "Altibase",
+];
 
 const DOCKER_CODE = `docker pull varsql/app:latest
 docker run -d --name=varsql-app -p 12312:8080 \\

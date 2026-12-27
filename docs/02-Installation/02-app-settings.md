@@ -37,7 +37,7 @@ With the default, embedded H2 (shown as **H2 (내장)** in the list), there is n
 
 ### Using a meta DB other than H2
 
-You can keep VarSQL's own data in MySQL, MariaDB, Oracle, SQL Server, PostgreSQL, CUBRID or Tibero. Prepare an empty database (schema) and an account that can create tables and sequences.
+You can keep VarSQL's own data in MySQL, MariaDB, Oracle, SQL Server, PostgreSQL or CUBRID. Prepare an empty database (schema) and an account that can create tables and sequences.
 
 1. Choose the database in **Meta DB type**. A type shown with **(no driver)** means the server does not have its JDBC driver yet.
 2. Choose the driver jar file and press **Upload driver**. You can continue without restarting the server. The file is saved in `varsql-home/jdbcDriver/meta`.
@@ -55,7 +55,6 @@ To add the driver yourself, put the jar in the `app` folder of the package (next
 | SQL Server | `jdbc:sqlserver://localhost:1433;databaseName=varsql;encrypt=false` |
 | PostgreSQL | `jdbc:postgresql://localhost:5432/varsql` |
 | CUBRID | `jdbc:cubrid:localhost:33000:varsql:::?charset=UTF-8` |
-| Tibero | `jdbc:tibero:thin:@localhost:8629:tibero` |
 
 :::caution
 Meta databases other than H2 have not been fully verified on real servers yet. Try a test installation before using one in production.

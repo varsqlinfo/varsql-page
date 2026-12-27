@@ -37,7 +37,7 @@ description: "VarSQL のインストール画面の手順: 表示言語、管理
 
 ### メタ DB を H2 以外にする
 
-VarSQL 自身のデータを MySQL、MariaDB、Oracle、SQL Server、PostgreSQL、CUBRID、Tibero に置くことができます。空の DB(スキーマ)と、テーブル・シーケンスを作成できるアカウントを事前に用意します。
+VarSQL 自身のデータを MySQL、MariaDB、Oracle、SQL Server、PostgreSQL、CUBRID に置くことができます。空の DB(スキーマ)と、テーブル・シーケンスを作成できるアカウントを事前に用意します。
 
 1. **メタ DB 種類**で DB を選びます。**(ドライバーなし)** と表示される種類は、サーバーにその JDBC ドライバーがまだないことを示します。
 2. ドライバーの jar ファイルを選び、**ドライバーをアップロード**を押します。サーバーを再起動せずにそのままインストールを続けられます。ファイルは `varsql-home/jdbcDriver/meta` に保存されます。
@@ -55,7 +55,6 @@ VarSQL 自身のデータを MySQL、MariaDB、Oracle、SQL Server、PostgreSQL�
 | SQL Server | `jdbc:sqlserver://localhost:1433;databaseName=varsql;encrypt=false` |
 | PostgreSQL | `jdbc:postgresql://localhost:5432/varsql` |
 | CUBRID | `jdbc:cubrid:localhost:33000:varsql:::?charset=UTF-8` |
-| Tibero | `jdbc:tibero:thin:@localhost:8629:tibero` |
 
 :::caution
 H2 以外のメタ DB は、実際のサーバーではまだ十分に検証されていません。本番で使う前に、テスト用のインストールで確認してください。

@@ -1,6 +1,6 @@
 ---
 sidebar_position: 4
-description: "See SQL execution plans for H2, MySQL, MariaDB, PostgreSQL, Oracle, Tibero, SQL Server and CUBRID in VarSQL."
+description: "See SQL execution plans for H2, MySQL, MariaDB, PostgreSQL, Oracle, Tibero, SQL Server, Sybase and CUBRID in VarSQL."
 ---
 
 # Execution plan
@@ -25,9 +25,10 @@ Press the **Execution plan** button on the SQL toolbar, or use the editor's righ
 | PostgreSQL | `EXPLAIN (FORMAT JSON[, ANALYZE])` |
 | Oracle, Tibero | `EXPLAIN PLAN` + `PLAN_TABLE` |
 | SQL Server | `SET SHOWPLAN_ALL ON` |
+| Sybase ASE | `SET SHOWPLAN ON` + `SET NOEXEC ON` |
 | CUBRID | The driver's query plan |
 
-On databases without support, the button and the tab are hidden.
+On databases without support (DB2, Derby, HSQLDB, SQLite, Firebird, ClickHouse, Altibase and Other), the button and the tab are hidden. See [Supported databases](/01-supported-databases.md).
 
 ## Safeguards
 
