@@ -7,7 +7,7 @@ description: "安装 VarSQL 前的准备：Java 21，以及在可直接运行的
 
 ## Java 21 或更高版本
 
-VarSQL 2.0 运行在 Java 21 或更高版本上。使用 Docker 时无需自行安装 Java。
+VarSQL 2.0 运行在 Java 21 或更高版本上。无需自行安装：名称中带 `-jre` 的发行包已包含 Java 运行时，Docker 镜像中也已包含。只有不含 Java 的发行包和 WAR 需要已安装的 Java。
 
 查看版本：
 
@@ -21,7 +21,8 @@ java -version
 
 | 方式 | 需要 | 说明 |
 | --- | --- | --- |
-| 可直接运行的发行包（推荐） | Java 21 | [安装与启动](/02-Installation/01-app-installation.md) |
+| 包含 Java 的发行包（推荐） | 无 | [安装与启动](/02-Installation/01-app-installation.md) |
+| 不含 Java 的发行包 | Java 21 | [安装与启动](/02-Installation/01-app-installation.md) |
 | 仅 WAR | Java 21，（可选）Tomcat 10.1 或更高版本 | [安装与启动](/02-Installation/01-app-installation.md#war-only) |
 | Docker | Docker | [使用 Docker 运行](/docs/Installation/docker) |
 

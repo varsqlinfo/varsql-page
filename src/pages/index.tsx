@@ -200,14 +200,41 @@ docker run -d --name=varsql-app -p 12312:8080 \\
 
 # http://localhost:12312/varsql/app/`;
 
-const PACKAGE_CODE = `# 1. Download varsql-<version>.zip from Releases and unzip it
-# 2. Java 21 or later is required (set VARSQL_JAVA_HOME in bin/env.sh or bin\\env.bat if needed)
+// Java 런타임이 들어 있는 배포판(-jre). 시스템마다 파일이 다르다
+const WINDOWS_CODE = `:: Java is included (jre folder). Nothing else to install
+curl.exe -LO https://github.com/varsqlinfo/varsql/releases/download/v<version>/varsql-<version>-windows-x64-jre.zip
+tar -xf varsql-<version>-windows-x64-jre.zip
+cd varsql-<version>
+bin\\start.bat
+
+:: http://127.0.0.1:12345/varsql/   (stop: bin\\stop.bat)`;
+
+const LINUX_CODE = `# Java is included (jre folder). On ARM64 use linux-aarch64
+curl -LO https://github.com/varsqlinfo/varsql/releases/download/v<version>/varsql-<version>-linux-x64-jre.tar.gz
+tar xzf varsql-<version>-linux-x64-jre.tar.gz
+cd varsql-<version>
+bin/start.sh
+
+# http://127.0.0.1:12345/varsql/   (stop: bin/stop.sh)`;
+
+const MACOS_CODE = `# Java is included (jre folder). On an Intel Mac use macos-x64
+curl -LO https://github.com/varsqlinfo/varsql/releases/download/v<version>/varsql-<version>-macos-aarch64-jre.tar.gz
+tar xzf varsql-<version>-macos-aarch64-jre.tar.gz
+cd varsql-<version>
+bin/start.sh
+
+# http://127.0.0.1:12345/varsql/   (stop: bin/stop.sh)`;
+
+// Java 가 없는 배포판: 설치된 Java 21 이상을 쓴다
+const PACKAGE_CODE = `# For any system that already has Java 21 or later
+# 1. Download varsql-<version>.zip from Releases and unzip it
+# 2. If "java" on PATH is older, set VARSQL_JAVA_HOME in bin/env.sh or bin\\env.bat
 bin/start.sh      # Windows: bin\\start.bat
 
 # http://127.0.0.1:12345/varsql/
 bin/stop.sh       # Windows: bin\\stop.bat`;
 
-const WAR_CODE = `# Download varsql-<version>.war from Releases
+const WAR_CODE = `# Java 21 or later is required. Download varsql-<version>.war from Releases
 java -Dfile.encoding=UTF-8 -jar varsql-<version>.war \\
   --server.port=12345 --server.servlet.context-path=/varsql
 
@@ -243,7 +270,7 @@ function Hero(): ReactNode {
           </Link>
         </div>
         <p className={styles.heroMeta}>
-          {t("home.hero.meta", "Open source · Apache License 2.0 · Runs on Java 21 or Docker")}
+          {t("home.hero.meta", "Open source · Apache License 2.0 · Java included · Docker image")}
         </p>
       </div>
       <div className={clsx("container", styles.heroShot)}>
@@ -378,6 +405,12 @@ function QuickStart(): ReactNode {
               "Start the server, open the address in a browser and follow the setup screen: administrator account, site settings and an optional example database.",
             )}
           </p>
+          <p>
+            {t(
+              "home.start.java",
+              "The Windows, Linux and macOS packages include Java, so there is nothing else to install. If Java 21 or later is already installed, use the ZIP without Java or the WAR.",
+            )}
+          </p>
           <Link className="button button--primary" to={INSTALL_DOC}>
             {t("home.start.guide", "Read the installation guide")}
           </Link>
@@ -387,7 +420,16 @@ function QuickStart(): ReactNode {
             <TabItem value="docker" label="Docker" default>
               <CodeBlock language="bash">{DOCKER_CODE}</CodeBlock>
             </TabItem>
-            <TabItem value="package" label={t("home.start.tab.package", "Ready-to-run package")}>
+            <TabItem value="windows" label="Windows">
+              <CodeBlock language="bat">{WINDOWS_CODE}</CodeBlock>
+            </TabItem>
+            <TabItem value="linux" label="Linux">
+              <CodeBlock language="bash">{LINUX_CODE}</CodeBlock>
+            </TabItem>
+            <TabItem value="macos" label="macOS">
+              <CodeBlock language="bash">{MACOS_CODE}</CodeBlock>
+            </TabItem>
+            <TabItem value="package" label={t("home.start.tab.zip", "ZIP (your Java)")}>
               <CodeBlock language="bash">{PACKAGE_CODE}</CodeBlock>
             </TabItem>
             <TabItem value="war" label="WAR">

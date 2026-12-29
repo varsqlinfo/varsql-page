@@ -14,6 +14,8 @@ description: "VarSQL शुरू होने की समस्याएँ �
 [VarSQL] Java 21 or later is required, but this is Java 17.0.9 (PATH: java).
 ```
 
+सबसे आसान तरीका Java वाला पैकेज है: Releases से अपने सिस्टम की `-jre` वाली फ़ाइल डाउनलोड करें। देखें [इंस्टॉल और शुरू करना](/02-Installation/01-app-installation.md)। अपना Java इस्तेमाल करने के लिए:
+
 Java 21 या उससे नया इंस्टॉल करें और सेटिंग फ़ाइल में उसका फ़ोल्डर लिखें। उसका उपयोग केवल VarSQL करता है, इसलिए सिस्टम का Java जैसा है वैसा रहता है।
 
 ```bat
@@ -28,6 +30,7 @@ VARSQL_JAVA_HOME="/usr/lib/jvm/java-21-openjdk"
 
 - JDK का फ़ोल्डर ही लिखें, उसका `bin` फ़ोल्डर नहीं।
 - संदेश में कोष्ठक के अंदर का पाठ बताता है कि Java कहाँ से लिया गया: `VARSQL_JAVA_HOME in bin\env.bat`, `JAVA_HOME` या `PATH`। अगर `VARSQL_JAVA_HOME` लिखा है, तो आपका लिखा फ़ोल्डर गलत है।
+- `bundled jre` का मतलब पैकेज के `jre` फ़ोल्डर का Java है।
 
 ### इसके बजाय JAVA_HOME एनवायरनमेंट वेरिएबल का उपयोग
 

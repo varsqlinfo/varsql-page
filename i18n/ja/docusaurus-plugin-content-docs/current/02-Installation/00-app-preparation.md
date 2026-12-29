@@ -7,7 +7,7 @@ description: "VarSQL インストール前の準備: Java 21 と、実行パッ�
 
 ## Java 21 以上
 
-VarSQL 2.0 は Java 21 以上で動作します。Docker で動かす場合は Java を別途インストールする必要はありません。
+VarSQL 2.0 は Java 21 以上で動作します。自分でインストールする必要はありません。名前に `-jre` が付いたパッケージには Java ランタイムが含まれ、Docker イメージにも含まれています。インストール済みの Java が必要なのは、Java を含まないパッケージと WAR だけです。
 
 バージョンの確認:
 
@@ -21,7 +21,8 @@ java -version
 
 | 方法 | 必要なもの | 案内 |
 | --- | --- | --- |
-| 実行パッケージ(推奨) | Java 21 | [インストールと起動](/02-Installation/01-app-installation.md) |
+| Java 同梱パッケージ(推奨) | なし | [インストールと起動](/02-Installation/01-app-installation.md) |
+| Java を含まないパッケージ | Java 21 | [インストールと起動](/02-Installation/01-app-installation.md) |
 | WAR のみ | Java 21、(任意) Tomcat 10.1 以上 | [インストールと起動](/02-Installation/01-app-installation.md#war-only) |
 | Docker | Docker | [Docker で実行](/docs/Installation/docker) |
 

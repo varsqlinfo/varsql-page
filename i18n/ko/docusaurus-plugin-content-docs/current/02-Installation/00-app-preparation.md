@@ -7,7 +7,7 @@ description: "VarSQL 설치 전 준비: Java 21, 그리고 실행형 배포판 /
 
 ## Java 21 이상
 
-VarSQL 2.0 은 Java 21 이상에서 실행됩니다. Docker 로 실행하면 Java 를 따로 설치하지 않아도 됩니다.
+VarSQL 2.0 은 Java 21 이상에서 실행됩니다. 직접 설치하지 않아도 됩니다. 이름에 `-jre` 가 붙은 배포판에는 Java 런타임이 들어 있고, Docker 이미지에도 들어 있습니다. Java 가 없는 배포판과 war 만 설치된 Java 가 필요합니다.
 
 버전 확인:
 
@@ -21,7 +21,8 @@ java -version
 
 | 방식 | 필요한 것 | 안내 |
 | --- | --- | --- |
-| 실행형 배포판(권장) | Java 21 | [설치 및 시작](/02-Installation/01-app-installation.md) |
+| Java 포함 배포판(권장) | 없음 | [설치 및 시작](/02-Installation/01-app-installation.md) |
+| Java 가 없는 배포판 | Java 21 | [설치 및 시작](/02-Installation/01-app-installation.md) |
 | war 만 사용 | Java 21, (선택) Tomcat 10.1 이상 | [설치 및 시작](/02-Installation/01-app-installation.md#war-only) |
 | Docker | Docker | [Docker 로 실행](/02-Installation/04-docker.md) |
 

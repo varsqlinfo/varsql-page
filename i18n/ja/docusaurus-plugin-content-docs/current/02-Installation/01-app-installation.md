@@ -7,17 +7,73 @@ description: "VarSQL のインストール手順: パッケージを展開し、
 
 VarSQL は展開してすぐ実行できるパッケージで提供されます。Tomcat を別途インストールする必要はありません。Web サーバーは `varsql.war` の中に入っています。
 
-[Releases](https://github.com/varsqlinfo/varsql/releases/latest) には、リリースごとに 3 つのファイルがあります。
+[Releases](https://github.com/varsqlinfo/varsql/releases/latest) には、リリースごとに次のファイルがあります。
 
 | ファイル | 内容 |
 | --- | --- |
-| `varsql-<バージョン>.zip` | VarSQL と起動スクリプト。展開してすぐ実行します |
-| `varsql-<バージョン>.war` | WAR のみ。`java -jar` で動かすか、既存の Tomcat 10.1 以上に配置するとき |
-| `varsql-<バージョン>.sha256` | 上の 2 つのファイルのチェックサム |
+| `varsql-<バージョン>-<platform>-jre.zip` / `.tar.gz` | VarSQL と起動スクリプトに、Java ランタイム(Eclipse Temurin 21 JRE)を `jre` フォルダーとして同梱したもの。**Java をインストールする必要はありません。** システムごとに 1 ファイルあります |
+| `varsql-<バージョン>.zip` | VarSQL と起動スクリプト。Java は含みません。Java 21 以上がすでにインストールされているシステム向け |
+| `varsql-<バージョン>.war` | WAR のみ。`java -jar` で動かすか、既存の Tomcat 10.1 以上に配置するとき。Java 21 以上が必要です |
+| `varsql-<バージョン>.sha256` | 上のすべてのファイルの SHA-256 チェックサム |
 
 ## 1. ダウンロードして展開
 
-`varsql-<バージョン>.zip` をダウンロードし、好きな場所に展開します。パスに空白を含まない場所をおすすめします。
+システムに Java がない、またはバージョンが古い場合は、お使いのシステム用の `-jre` ファイルを選びます。Java 21 以上がすでにインストールされていれば、サイズの小さい `varsql-<バージョン>.zip` をどのシステムでも使えます。
+
+| システム | ファイル |
+| --- | --- |
+| Windows (x64) | `varsql-<バージョン>-windows-x64-jre.zip` |
+| Linux (x64) | `varsql-<バージョン>-linux-x64-jre.tar.gz` |
+| Linux (ARM64) | `varsql-<バージョン>-linux-aarch64-jre.tar.gz` |
+| macOS (Apple シリコン) | `varsql-<バージョン>-macos-aarch64-jre.tar.gz` |
+| macOS (Intel) | `varsql-<バージョン>-macos-x64-jre.tar.gz` |
+| Java 21 以上がインストールされたすべてのシステム | `varsql-<バージョン>.zip` |
+
+好きな場所に展開します。パスに空白を含まない場所をおすすめします。どのファイルも `varsql-<バージョン>` フォルダーに展開されます。以下のコマンドの `<バージョン>` はリリース番号(例: `2.8.0`)に置き換えます。
+
+**Windows**
+
+Releases からファイルをダウンロードして展開します(右クリック → すべて展開)。コマンドプロンプトでは次のようにします。
+
+```bat
+curl.exe -LO https://github.com/varsqlinfo/varsql/releases/download/v<バージョン>/varsql-<バージョン>-windows-x64-jre.zip
+tar -xf varsql-<バージョン>-windows-x64-jre.zip
+```
+
+**Linux**
+
+ARM64 では `linux-x64` の代わりに `linux-aarch64` を使います。`uname -m` で確認できます(`x86_64` または `aarch64`)。
+
+```bash
+curl -LO https://github.com/varsqlinfo/varsql/releases/download/v<バージョン>/varsql-<バージョン>-linux-x64-jre.tar.gz
+tar xzf varsql-<バージョン>-linux-x64-jre.tar.gz
+```
+
+**macOS**
+
+Intel Mac では `macos-aarch64` の代わりに `macos-x64` を使います。`uname -m` で確認できます(`arm64` または `x86_64`)。
+
+```bash
+curl -LO https://github.com/varsqlinfo/varsql/releases/download/v<バージョン>/varsql-<バージョン>-macos-aarch64-jre.tar.gz
+tar xzf varsql-<バージョン>-macos-aarch64-jre.tar.gz
+```
+
+ブラウザーでダウンロードしたファイルで、macOS が同梱の Java の実行を拒否する場合は、ダウンロードの印を一度だけ取り除きます: `xattr -dr com.apple.quarantine varsql-<バージョン>`
+
+**Java を含まないパッケージ(`varsql-<バージョン>.zip`)**: どのシステムでも同じです。展開し、Java 21 以上をインストールしておきます([手順 3](#java-path) を参照)。
+
+ダウンロードしたファイルを確認するには、SHA-256 の値を `varsql-<バージョン>.sha256` にあるそのファイルの行と比べます。
+
+```bash
+# Windows
+certutil -hashfile varsql-<バージョン>-windows-x64-jre.zip SHA256
+
+# Linux
+sha256sum varsql-<バージョン>-linux-x64-jre.tar.gz
+
+# macOS
+shasum -a 256 varsql-<バージョン>-macos-aarch64-jre.tar.gz
+```
 
 ```
 varsql-<バージョン>/
@@ -27,6 +83,7 @@ varsql-<バージョン>/
 │  ├─ env.bat, env.sh       設定: Java のパス、インストールパス、ポート、JVM オプション
 │  ├─ start.bat, start.sh   起動
 │  └─ stop.bat, stop.sh     停止
+├─ jre/                     Java ランタイム (-jre のファイルのみ)
 ├─ licenses/                同梱しているオープンソースのライセンス
 ├─ README.txt
 ├─ LICENSE.txt              Apache License 2.0
@@ -65,7 +122,7 @@ Java が見つかると、使用する Java、インストールパス、アド�
 
 ```
 [VarSQL] Java was not found (PATH: java).
-[VarSQL] Install Java 21 or later, then open bin\env.bat and set its folder:
+[VarSQL] Install Java 21 or later (or use the VarSQL package that includes a JRE), then open bin\env.bat and set its folder:
 [VarSQL]     set "VARSQL_JAVA_HOME=C:\path\to\jdk-21"
 ```
 
@@ -73,7 +130,28 @@ Java が見つかると、使用する Java、インストールパス、アド�
 [VarSQL] Java 21 or later is required, but this is Java 17.0.9 (PATH: java).
 ```
 
-Java 21 以上をインストールし、設定ファイルをテキストエディターで開いて、Java をインストールしたフォルダーを書きます。`bin` フォルダーではなく JDK のフォルダーそのものを書きます。
+解決方法は 2 つあります。
+
+- **Java を同梱したパッケージを使う**: お使いのシステム用の `-jre` ファイルをダウンロードします(手順 1)。インストールするものはありません。
+- **Java 21 以上をインストールする**:
+
+```bash
+# Windows
+winget install EclipseAdoptium.Temurin.21.JRE
+
+# Ubuntu / Debian
+sudo apt install openjdk-21-jre-headless
+
+# RHEL / Rocky Linux / Fedora
+sudo dnf install java-21-openjdk-headless
+
+# macOS (Homebrew)
+brew install --cask temurin@21
+```
+
+[Adoptium](https://adoptium.net/temurin/releases/?version=21) からインストーラーをダウンロードすることもできます。
+
+インストールした Java が `PATH` の `java` でない場合は、設定ファイルをテキストエディターで開いて、Java をインストールしたフォルダーを書きます。`bin` フォルダーではなく JDK のフォルダーそのものを書きます。
 
 **Windows — `bin\env.bat`**
 
@@ -91,7 +169,7 @@ set "VARSQL_JAVA_HOME=C:\Java\jdk-21"
 VARSQL_JAVA_HOME="/usr/lib/jvm/java-21-openjdk"
 ```
 
-保存して起動スクリプトをもう一度実行します。Java は `VARSQL_JAVA_HOME` → 環境変数 `JAVA_HOME` → `PATH` の `java` の順に探します。システムの Java がすでに 21 以上なら、`VARSQL_JAVA_HOME` は空のままでかまいません。
+保存して起動スクリプトをもう一度実行します。Java は `VARSQL_JAVA_HOME` → パッケージの `jre` フォルダー(`-jre` のファイル) → 環境変数 `JAVA_HOME` → `PATH` の `java` の順に探します。`VARSQL_JAVA_HOME` が空でも、残りのどれかが Java 21 以上なら設定は不要です。
 
 ## 4. その他の設定
 
@@ -99,7 +177,7 @@ VARSQL_JAVA_HOME="/usr/lib/jvm/java-21-openjdk"
 
 | 名前 | 既定値 | 説明 |
 | --- | --- | --- |
-| `VARSQL_JAVA_HOME` | 空 | Java 21 以上をインストールしたフォルダー |
+| `VARSQL_JAVA_HOME` | 空 | Java 21 以上をインストールしたフォルダー。空の場合はパッケージの `jre` フォルダー、次に `JAVA_HOME`、次に `PATH` の `java` |
 | `VARSQL_HOME` | 空 | インストールパス(設定、内部 DB、アップロードファイル、ログ)。空の場合はパッケージの `varsql-home` フォルダー |
 | `VARSQL_PORT` | `12345` | HTTP ポート。ほかのプログラムが使っている場合は変更します |
 | `VARSQL_JAVA_OPTS` | `-Xms512m -Xmx2g` | メモリなどの JVM オプション |
@@ -140,6 +218,14 @@ bin/stop.sh
 タスクマネージャー、`taskkill /F`、`kill -9` で終了しないでください。強制終了すると内部 DB のファイルが壊れることがあります。
 :::
 
+## 同梱の Java ランタイム {#bundled-jre}
+
+`-jre` のファイルには、変更を加えていない Eclipse Temurin 21 JRE が `jre` フォルダーに入っています。この Java を使うのは VarSQL だけです。システムには何もインストールされず、`PATH` も変わりません。
+
+- **別の Java を使う**: `VARSQL_JAVA_HOME` にそのフォルダーを書くか、`jre` フォルダーを削除します。
+- **Java のセキュリティ更新**: 新しい VarSQL パッケージの `jre` フォルダーに入れ替えるか、自分で更新している Java を `VARSQL_JAVA_HOME` に指定します。
+- **ライセンス**: ランタイムは VarSQL とは別のプログラムで、GNU GPL v2 + Classpath Exception に従います。`licenses/JRE-NOTICE.txt` とランタイムの `legal` フォルダーを参照してください。
+
 ## WAR のみ {#war-only}
 
 ### java -jar で実行
@@ -149,6 +235,8 @@ WAR ファイルはそのまま実行できます。
 ```bash
 java -Dfile.encoding=UTF-8 -jar varsql-<バージョン>.war --server.port=12345 --server.servlet.context-path=/varsql
 ```
+
+WAR ファイルに Java は含まれないため、Java 21 以上がインストールされている必要があります([システムごとのインストールコマンド](#java-path))。Java をインストールせずに動かすには、`java` の代わりに `-jre` パッケージの Java を使います: `varsql-<バージョン>/jre/bin/java` (Windows: `jre\bin\java.exe`、macOS: `jre/Contents/Home/bin/java`)。
 
 - アドレス: `http://localhost:12345/varsql/`
 - インストールパスの既定値はホームフォルダーの `.varsql` です。`-Dcom.varsql.resource.root=パス` で変更します。

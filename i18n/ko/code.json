@@ -21,7 +21,7 @@
     "message": "다운로드"
   },
   "home.hero.meta": {
-    "message": "오픈소스 · Apache License 2.0 · Java 21 또는 Docker 로 실행"
+    "message": "오픈소스 · Apache License 2.0 · Java 포함 · Docker 이미지"
   },
   "home.hero.shotAlt": {
     "message": "VarSQL SQL 작업 화면: 객체 목록, SQL 편집기, 결과 그리드"
@@ -221,8 +221,11 @@
   "home.start.guide": {
     "message": "설치 안내 보기"
   },
-  "home.start.tab.package": {
-    "message": "실행형 배포판"
+  "home.start.java": {
+    "message": "Windows, Linux, macOS 배포판에는 Java 가 들어 있어 따로 설치할 것이 없습니다. Java 21 이상이 이미 설치되어 있으면 Java 가 없는 ZIP 이나 WAR 를 쓰면 됩니다."
+  },
+  "home.start.tab.zip": {
+    "message": "ZIP (설치된 Java)"
   },
   "home.closing.title": {
     "message": "예제 DB 로 VarSQL 을 써 보세요"

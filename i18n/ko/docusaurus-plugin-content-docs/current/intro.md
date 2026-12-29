@@ -51,6 +51,22 @@ JDBC 드라이버는 관리자 화면에서 등록합니다. [DB 연결](/02-Ins
 
 한국어, 영어, 일본어, 중국어를 지원합니다. 로그인 화면이나 환경설정에서 바꿉니다.
 
+## 내려받기 {#download}
+
+VarSQL 은 [Releases](https://github.com/varsqlinfo/varsql/releases/latest) 에서 받습니다. 이름에 `-jre` 가 붙은 파일에는 Java 런타임이 들어 있어 Java 를 설치하지 않아도 됩니다. 자기 시스템에 맞는 파일을 고릅니다.
+
+| 시스템 | 파일 | Java |
+| --- | --- | --- |
+| Windows (x64) | `varsql-<버전>-windows-x64-jre.zip` | 포함 |
+| Linux (x64) | `varsql-<버전>-linux-x64-jre.tar.gz` | 포함 |
+| Linux (ARM64) | `varsql-<버전>-linux-aarch64-jre.tar.gz` | 포함 |
+| macOS (Apple 실리콘) | `varsql-<버전>-macos-aarch64-jre.tar.gz` | 포함 |
+| macOS (Intel) | `varsql-<버전>-macos-x64-jre.tar.gz` | 포함 |
+| 모든 시스템 (Java 가 없는 ZIP) | `varsql-<버전>.zip` | Java 21 이상이 설치되어 있어야 합니다 |
+| 모든 시스템 (WAR, Tomcat 10.1 이상에도 사용) | `varsql-<버전>.war` | Java 21 이상이 설치되어 있어야 합니다 |
+
+압축을 풀고 `bin\start.bat`(Windows) 또는 `bin/start.sh`(Linux, macOS)를 실행합니다. 시스템별 명령은 [설치 및 시작](/02-Installation/01-app-installation.md)에 있습니다. [Docker 이미지](/02-Installation/04-docker.md)도 있습니다.
+
 ## 다음 단계
 
 1. [준비](/02-Installation/00-app-preparation.md)

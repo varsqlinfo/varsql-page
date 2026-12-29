@@ -11,7 +11,7 @@ Always **back up the install path** (`varsql-home`) before upgrading.
 
 1. Stop VarSQL with `bin\stop.bat` (Linux: `bin/stop.sh`).
 2. Back up the `varsql-home` folder.
-3. Replace `app/varsql.war` and the `start` / `stop` scripts in `bin` with the ones from the new package.
+3. Replace `app/varsql.war` and the `start` / `stop` scripts in `bin` with the ones from the new package. If you use a package with `-jre`, replace the `jre` folder too.
 4. Leave `bin/env.bat`, `bin/env.sh`, `varsql-home` and any JDBC driver jars you put in `app` as they are.
 5. Start VarSQL with `bin\start.bat` (Linux: `bin/start.sh`).
 

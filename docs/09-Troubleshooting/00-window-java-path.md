@@ -14,6 +14,8 @@ description: "Fix VarSQL startup problems: Java not found, Java version, port co
 [VarSQL] Java 21 or later is required, but this is Java 17.0.9 (PATH: java).
 ```
 
+The simplest fix is the package that includes Java: download the `-jre` file for your system from Releases. See [Install and start](/02-Installation/01-app-installation.md). To use your own Java instead:
+
 Install Java 21 or later and write its folder in the settings file. Only VarSQL uses it, so the system Java stays as it is.
 
 ```bat
@@ -28,6 +30,7 @@ VARSQL_JAVA_HOME="/usr/lib/jvm/java-21-openjdk"
 
 - Write the JDK folder itself, not its `bin` folder.
 - The text in parentheses in the message shows where the Java came from: `VARSQL_JAVA_HOME in bin\env.bat`, `JAVA_HOME` or `PATH`. If it says `VARSQL_JAVA_HOME`, the folder you wrote is wrong.
+- `bundled jre` means the Java in the `jre` folder of the package.
 
 ### Using the JAVA_HOME environment variable instead
 

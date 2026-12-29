@@ -51,6 +51,22 @@ JDBC drivers are registered in the administrator screen. See [Database connectio
 
 The interface is available in Korean, English, Japanese and Chinese. Change it on the login screen or in preferences.
 
+## Download {#download}
+
+Get VarSQL from [Releases](https://github.com/varsqlinfo/varsql/releases/latest). The files with `-jre` include a Java runtime, so Java does not have to be installed. Pick the one for your system.
+
+| System | File | Java |
+| --- | --- | --- |
+| Windows (x64) | `varsql-<version>-windows-x64-jre.zip` | Included |
+| Linux (x64) | `varsql-<version>-linux-x64-jre.tar.gz` | Included |
+| Linux (ARM64) | `varsql-<version>-linux-aarch64-jre.tar.gz` | Included |
+| macOS (Apple silicon) | `varsql-<version>-macos-aarch64-jre.tar.gz` | Included |
+| macOS (Intel) | `varsql-<version>-macos-x64-jre.tar.gz` | Included |
+| Any system (ZIP without Java) | `varsql-<version>.zip` | Java 21 or later must be installed |
+| Any system (WAR, also for Tomcat 10.1 or later) | `varsql-<version>.war` | Java 21 or later must be installed |
+
+Unpack the file and run `bin\start.bat` (Windows) or `bin/start.sh` (Linux, macOS). The commands for each system are in [Install and start](/02-Installation/01-app-installation.md). There is also a [Docker image](/02-Installation/04-docker.md).
+
 ## Next steps
 
 1. [Preparation](/02-Installation/00-app-preparation.md)

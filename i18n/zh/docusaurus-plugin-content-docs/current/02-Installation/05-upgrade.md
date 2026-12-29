@@ -11,7 +11,7 @@ description: "升级 VarSQL：替换发行包文件、Docker，以及从 1.x 到
 
 1. 用 `bin\stop.bat`（Linux：`bin/stop.sh`）停止 VarSQL。
 2. 备份 `varsql-home` 文件夹。
-3. 用新发行包中的文件替换 `app/varsql.war` 以及 `bin` 中的 `start` / `stop` 脚本。
+3. 用新发行包中的文件替换 `app/varsql.war` 以及 `bin` 中的 `start` / `stop` 脚本。如果使用的是 `-jre` 发行包，也请替换 `jre` 文件夹。
 4. 保留 `bin/env.bat`、`bin/env.sh`、`varsql-home`，以及放在 `app` 中的 JDBC 驱动 jar。
 5. 用 `bin\start.bat`（Linux：`bin/start.sh`）启动。
 

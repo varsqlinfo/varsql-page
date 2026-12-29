@@ -11,7 +11,7 @@ description: "VarSQL 버전 올리기: 배포판 파일 교체, Docker, 1.x 에�
 
 1. `bin\stop.bat`(Linux: `bin/stop.sh`)으로 VarSQL 을 멈춥니다.
 2. `varsql-home` 폴더를 백업합니다.
-3. `app/varsql.war` 와 `bin` 의 `start` / `stop` 스크립트를 새 배포판의 것으로 바꿉니다.
+3. `app/varsql.war` 와 `bin` 의 `start` / `stop` 스크립트를 새 배포판의 것으로 바꿉니다. `-jre` 배포판을 쓰면 `jre` 폴더도 새 것으로 바꿉니다.
 4. `bin/env.bat`, `bin/env.sh`, `varsql-home`, 그리고 `app` 에 넣어 둔 JDBC 드라이버 jar 는 그대로 둡니다.
 5. `bin\start.bat`(Linux: `bin/start.sh`)으로 시작합니다.
 

@@ -11,7 +11,7 @@ description: "VarSQL अपग्रेड करना: पैकेज की 
 
 1. `bin\stop.bat` (Linux: `bin/stop.sh`) से VarSQL बंद करें।
 2. `varsql-home` फ़ोल्डर का बैकअप लें।
-3. `app/varsql.war` और `bin` की `start` / `stop` स्क्रिप्ट को नए पैकेज की फ़ाइलों से बदलें।
+3. `app/varsql.war` और `bin` की `start` / `stop` स्क्रिप्ट को नए पैकेज की फ़ाइलों से बदलें। अगर आप `-jre` वाला पैकेज इस्तेमाल करते हैं, तो `jre` फ़ोल्डर भी बदलें।
 4. `bin/env.bat`, `bin/env.sh`, `varsql-home` और `app` में रखी JDBC ड्राइवर की jar को जैसा है वैसा रहने दें।
 5. `bin\start.bat` (Linux: `bin/start.sh`) से VarSQL शुरू करें।
 

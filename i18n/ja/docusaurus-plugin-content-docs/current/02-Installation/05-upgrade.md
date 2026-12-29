@@ -11,7 +11,7 @@ description: "VarSQL のバージョンアップ: パッケージのファイル
 
 1. `bin\stop.bat`(Linux: `bin/stop.sh`)で VarSQL を停止します。
 2. `varsql-home` フォルダーをバックアップします。
-3. `app/varsql.war` と `bin` の `start` / `stop` スクリプトを新しいパッケージのものに入れ替えます。
+3. `app/varsql.war` と `bin` の `start` / `stop` スクリプトを新しいパッケージのものに入れ替えます。 `-jre` のパッケージを使っている場合は、`jre` フォルダーも入れ替えます。
 4. `bin/env.bat`、`bin/env.sh`、`varsql-home`、そして `app` に置いた JDBC ドライバーの jar はそのままにします。
 5. `bin\start.bat`(Linux: `bin/start.sh`)で起動します。
 

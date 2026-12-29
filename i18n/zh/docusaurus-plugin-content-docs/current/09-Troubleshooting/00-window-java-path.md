@@ -14,6 +14,8 @@ description: "解决 VarSQL 启动问题：找不到 Java、Java 版本、端口
 [VarSQL] Java 21 or later is required, but this is Java 17.0.9 (PATH: java).
 ```
 
+最简单的办法是使用包含 Java 的发行包：从 Releases 下载适合你系统的 `-jre` 文件。请参阅[安装与启动](/02-Installation/01-app-installation.md)。如果要使用自己安装的 Java：
+
 安装 Java 21 或更高版本，并在设置文件中写上它的文件夹。只有 VarSQL 使用该 Java，系统的 Java 可以保持不变。
 
 ```bat
@@ -28,6 +30,7 @@ VARSQL_JAVA_HOME="/usr/lib/jvm/java-21-openjdk"
 
 - 请写 JDK 文件夹本身，而不是其中的 `bin` 文件夹。
 - 信息中括号里的内容表示该 Java 的来源：`VARSQL_JAVA_HOME in bin\env.bat`、`JAVA_HOME` 或 `PATH`。如果显示 `VARSQL_JAVA_HOME`，说明写的文件夹不正确。
+- `bundled jre` 表示发行包 `jre` 文件夹中的 Java。
 
 ### 改用环境变量 JAVA_HOME
 

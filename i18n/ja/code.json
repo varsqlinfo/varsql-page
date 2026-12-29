@@ -21,7 +21,7 @@
     "message": "ダウンロード"
   },
   "home.hero.meta": {
-    "message": "オープンソース · Apache License 2.0 · Java 21 または Docker で動作"
+    "message": "オープンソース · Apache License 2.0 · Java 同梱 · Docker イメージ"
   },
   "home.hero.shotAlt": {
     "message": "VarSQL の SQL 作業画面：オブジェクト一覧、SQL エディタ、結果グリッド"
@@ -221,8 +221,11 @@
   "home.start.guide": {
     "message": "インストールガイドを読む"
   },
-  "home.start.tab.package": {
-    "message": "実行パッケージ"
+  "home.start.java": {
+    "message": "Windows、Linux、macOS 用のパッケージには Java が含まれているので、ほかにインストールするものはありません。Java 21 以上がすでにインストールされている場合は、Java を含まない ZIP か WAR を使えます。"
+  },
+  "home.start.tab.zip": {
+    "message": "ZIP (既存の Java)"
   },
   "home.closing.title": {
     "message": "サンプル DB で VarSQL を試す"

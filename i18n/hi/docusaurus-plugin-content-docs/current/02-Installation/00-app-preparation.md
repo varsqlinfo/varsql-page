@@ -7,7 +7,7 @@ description: "VarSQL इंस्टॉल करने से पहले क�
 
 ## Java 21 या उससे नया
 
-VarSQL 2.0 Java 21 या उससे नए संस्करण पर चलता है। Docker के साथ आपको Java अलग से इंस्टॉल करने की ज़रूरत नहीं है।
+VarSQL 2.0 Java 21 या उससे नए संस्करण पर चलता है। इसे खुद इंस्टॉल करना ज़रूरी नहीं है: जिन पैकेज के नाम में `-jre` है उनमें Java रनटाइम शामिल है, और Docker इमेज में भी है। केवल Java के बिना वाले पैकेज और WAR के लिए इंस्टॉल किया हुआ Java चाहिए।
 
 संस्करण जाँचें:
 
@@ -21,7 +21,8 @@ java -version
 
 | तरीका | क्या चाहिए | मार्गदर्शिका |
 | --- | --- | --- |
-| तैयार पैकेज (अनुशंसित) | Java 21 | [इंस्टॉल और शुरू करना](/02-Installation/01-app-installation.md) |
+| Java वाला पैकेज (अनुशंसित) | कुछ नहीं | [इंस्टॉल और शुरू करना](/02-Installation/01-app-installation.md) |
+| Java के बिना पैकेज | Java 21 | [इंस्टॉल और शुरू करना](/02-Installation/01-app-installation.md) |
 | केवल WAR | Java 21, वैकल्पिक रूप से Tomcat 10.1 या उससे नया | [इंस्टॉल और शुरू करना](/02-Installation/01-app-installation.md#war-only) |
 | Docker | Docker | [Docker के साथ चलाना](/docs/Installation/docker) |
 

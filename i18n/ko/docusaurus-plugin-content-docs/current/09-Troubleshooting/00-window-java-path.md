@@ -14,6 +14,8 @@ description: "VarSQL 실행 문제 해결: Java 를 찾지 못할 때, Java 버�
 [VarSQL] Java 21 or later is required, but this is Java 17.0.9 (PATH: java).
 ```
 
+가장 쉬운 방법은 Java 가 들어 있는 배포판을 쓰는 것입니다. Releases 에서 자기 시스템에 맞는 `-jre` 파일을 받습니다. [설치 및 시작](/02-Installation/01-app-installation.md)을 참고하세요. 설치한 Java 를 쓰려면 다음과 같이 합니다.
+
 Java 21 이상을 설치하고 설정 파일에 그 폴더를 적습니다. VarSQL 만 그 Java 를 쓰므로 시스템의 Java 는 그대로 둘 수 있습니다.
 
 ```bat
@@ -28,6 +30,7 @@ VARSQL_JAVA_HOME="/usr/lib/jvm/java-21-openjdk"
 
 - `bin` 폴더가 아니라 JDK 폴더 자체를 적습니다.
 - 메시지의 괄호 안은 그 Java 를 어디에서 찾았는지입니다: `VARSQL_JAVA_HOME in bin\env.bat`, `JAVA_HOME`, `PATH`. `VARSQL_JAVA_HOME` 으로 나오면 적은 폴더가 잘못된 것입니다.
+- `bundled jre` 는 배포판의 `jre` 폴더에 든 Java 입니다.
 
 ### 환경 변수 JAVA_HOME 을 쓰려면
 
